@@ -14,10 +14,18 @@ The Controller existed since the dawn of the station (which no living human can 
 ### Gameplay
 It is a nonplayable character and does not compete to win.
 
-## The protagonist
+## The protagonist (name TBD)
 ### Appearance
+I don't want to specify their gender because it is not really relevant, so a unisex style is preferred.
 ### Personality
+they are an engineer who first discovered the fault in the station. The character is inspired by the typical UChicago student: nerdy and quiet, a bit hesitant to confront other people, privileged in terms of knowledge and education they have received.
+### Gameplay
+It has a "mechanic" trait which allows it to repair most of the apparatuses in the station. 
 
-## 
+## The veteran (name TBD)
 ### Appearance
+a middle-aged politician. I haven't specified the gender yet, but it's planned to be determined, as it is not the protagonist and there is no need to leave every character in this game as non-gendered.
 ### Personality
+They have served as a safety officer for a long time and earned their position through charisma and hard work. As a result, they stick to order and hierarchy, and thus open discussion and egalitarianism are not their favorite.
+### Gameplay
+Starts the game as the minister of safety. 
