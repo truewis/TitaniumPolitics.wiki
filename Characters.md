@@ -11,6 +11,8 @@ It is a nonplayable character and does not compete to win.
 A cute girl humanoid robot, inspired by The Oracle in the Matrix movie.
 ### Personality
 The Controller existed since the dawn of the station (which no living human can trace back to) to record the history of the station. It mostly stays in the observatory, but welcomes whoever visits it. It possesses every knowledge that is present in the station and will willingly present any of that to whoever. It cannot lie or hide information. It possesses very little emotional intelligence as a result. Its physical capabilities are also limited, not much greater than a human child. It is interested in new information, technology, and trivia, but will not actively work on resolving problems or conflicts in the station.
+### Gameplay
+It is a nonplayable character and does not compete to win.
 
 ## The protagonist
 ### Appearance
