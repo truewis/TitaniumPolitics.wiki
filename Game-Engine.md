@@ -7,3 +7,5 @@
 * They can trade resources and information
 * Different actions, based on their traits
 * Each agents have different traits and stats, similar to TRPGs.
+
+[Link to GameEngine](../core/src)
