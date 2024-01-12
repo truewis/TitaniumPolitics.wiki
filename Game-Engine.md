@@ -8,4 +8,4 @@
 * Different actions, based on their traits
 * Each agents have different traits and stats, similar to TRPGs.
 
-[Link to GameEngine](../core/src)
+[Link to GameEngine source code](https://github.com/truewis/TitaniumPolitics/blob/master/core/src/com/titaniumPolitics/game/core/GameEngine.kt)
