@@ -39,7 +39,7 @@ Otherwise they are the same.
 **ongoingMeetings**: meetings that are currently taking place.
 **ongoingConferences**: meetings that are currently taking place.
 
-**budget**: party name is the key, amount of allocated Water is the value. The budget is proposed and executed every 15 days, delivering the specified amount of water to the home base of each party.
+**budget**: party name is the key, amount of allocated Water is the value. The budget is proposed and executed every 15 days, delivering the specified amount of water and ration to the home base of each party.
 
 **informations**: List of information.
 
