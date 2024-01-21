@@ -24,6 +24,8 @@ The player will learn how to manage the division. Then the old Mechanic will sud
 
 ## UI
 
+Locations UI, Apparatus UI for each place, Information UI, and home UI for sleeping, eating, and managing personal resources.
+
 ## Sound and Music
 
 
