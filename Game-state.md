@@ -28,6 +28,7 @@ playerAgent: name of the character which player controls. All other characters s
 parties: list of parties.
 
 These values must be modified through getters and setters. 
+
 _mutuality: a number attached to each ordered pair of characters. 50 means neutral, 0 means enemies, 100 means friends. 
 _partyMutuality: a number attached to each ordered pair of parties. 50 means neutral, 0 means enemies, 100 means friends. 
 
