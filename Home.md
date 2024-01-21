@@ -21,3 +21,7 @@ The game begins with the player character joining the infrastructure division. T
 The player will learn how to manage the division. Then the old Mechanic will suddenly die. The player has to win the popular vote to become the new Mechanic.
 
 ## UI
+
+## Sound and Music
+
+
