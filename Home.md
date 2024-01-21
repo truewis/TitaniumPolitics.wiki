@@ -14,11 +14,13 @@ We will have functional mines, reservoirs, farms, hangers, the generator, the ma
 
 ## Gameplay
 
-The player character will be appointed to be the infrastructure division leader and then elected to be The Mechanic, which ends the demo. 
+The player character will be appointed to be the infrastructure division leader and then elected to be The Mechanic, which ends the demo. No actual victory conditions will be implemented.
 
 The game begins with the player character joining the infrastructure division. They will work and receive salaries until the infrastructure division leader falls ill. The infrastructure division leader will resign, leaving the position empty. The current Mechanic will assign a new person for the position, and it is the player's job to win his nomination.
 
 The player will learn how to manage the division. Then the old Mechanic will suddenly die. The player has to win the popular vote to become the new Mechanic.
+
+## AI
 
 ## UI
 
