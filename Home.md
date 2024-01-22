@@ -22,6 +22,8 @@ The player will learn how to manage the division. Then the old Mechanic will sud
 
 ## AI
 
+We need AI agents to compete with the player character to win positions. We also want it to handle daily routines like attending meetings with ease. 
+
 ## UI
 
 Locations UI, Apparatus UI for each place, Information UI, and home UI for sleeping, eating, and managing personal resources.
