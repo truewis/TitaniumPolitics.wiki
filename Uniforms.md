@@ -4,6 +4,7 @@
 ## Internal
 
 ![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/4e4f15da-9bef-47c4-b61e-7a4976b48cfb)
+
 -Officers of the internal division wear clothes made of soft fabric as a sign of authority. They are white-collar workers.
 
 ## Infrastructure
@@ -13,6 +14,7 @@
 ![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/afe1ad0e-6ac3-4e1e-aa46-7bfeecac9a6c)
 
 -Officers of the infrastructure division wear protective trousers made of industrial fibers. They carry tools in large pockets.
+
 -They wear protective helmets.
 
 ## Safety
