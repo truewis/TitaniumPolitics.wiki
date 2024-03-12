@@ -52,6 +52,9 @@
 -Pipes behind the tanks, connecting them.
 
 -Gauges and pumps connected to the pipes.
+![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/bfeb07d8-d744-4176-abbc-ba467691e864)
+![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/12a019f3-f633-4feb-9401-a3b3628cb68a)
+
 
 ## Mines
 ![redMine](https://github.com/truewis/TitaniumPolitics/assets/22466647/70b7ee8d-3773-4ed0-bc16-8252e1f7b79a)
