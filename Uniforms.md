@@ -24,7 +24,8 @@
 ![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/e4e1f919-fd50-4c70-b7d8-90498d05a19d)
 
 -Officers of the safety division wear protective vests and helmets with visor and headset.
--They carry batons. Note that the use of destructive weapons within the station is a no-go, as it could breach the station wall to outer space and kill everyone.
+
+-They carry batons. Note that the use of destructive weapons within the station is off-limits, as it could breach the station wall to outer space and kill everyone.
 
 ## Bioengineering
 ![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/f1ffbd9c-fa78-4347-a5f7-93f0c07ae6c0)
