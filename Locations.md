@@ -64,13 +64,14 @@
 ![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/12a019f3-f633-4feb-9401-a3b3628cb68a)
 
 
-## Mines
+## Excavation Shafts
 ![redMine](https://github.com/truewis/TitaniumPolitics/assets/22466647/70b7ee8d-3773-4ed0-bc16-8252e1f7b79a)
 -A long vertical elevator shaft, supported by an array of truss beams:
 ![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/6faed83f-1566-40d8-bffb-dc7a8da094ab)
 -The bottom of the shaft vanishes into the darkness.
 
 -An array of pipes going down on the wall of the chasm, connecting gas flow and electricity across various levels of the mine.   
+
 ## Farms
 ![farm](https://github.com/truewis/TitaniumPolitics/assets/22466647/90746f5d-5fb5-4d45-8be8-64eb1a48de11)
 -A long array of Hydroponic farm plots
@@ -78,6 +79,20 @@
 -Ceiling light to keep the plants alive
 
 -Various devices on the top of the farm plots, to water them and measure the growth.
-## Hangers
+## Construction Fields
 ![_63c2ea3f-3358-4a60-abef-384d60e827c0](https://github.com/truewis/TitaniumPolitics/assets/22466647/9f2f6b0a-0926-4aa4-8a34-24f525888208)
--TBD
+-Ceiling Hoists, you can blur the details.
+![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/24aa4298-2a68-4997-8b21-9d9f4d1e4526)
+![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/2dc3765d-4d56-4089-821b-07ca8416ed0f)
+
+## Rescue Stations
+
+## Electrolysis Station
+
+## Recycle Facility
+
+## Security Check
+
+## Mining School
+
+## Tech School
