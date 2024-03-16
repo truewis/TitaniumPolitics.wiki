@@ -26,26 +26,67 @@ It has a "mechanic" trait which allows it to repair most of the apparatuses in t
 ### Appearance
 a middle-aged politician. I haven't specified the gender yet, but it's planned to be determined, as it is not the protagonist and there is no need to leave every character in this game as non-gendered.
 ### Personality
-They have served as a safety officer for a long time and earned their position through charisma and hard work. As a result, they stick to order and hierarchy, and thus open discussion and egalitarianism are not their favorite.
-### Gameplay
+They have served as a safety officer for a long time and earned their position through charisma and hard work. As a result, they stick to order and hierarchy, and thus open discussion and egalitarianism are not their favorite. Out of all of the leaders, this one is perhaps the most ruthless. This Leader is a shadowy, vague figure, rarely seen in public besides official functions and meetings for the board position. They run an extremely tight ship; the members of the Safety Division are all competent, trained, and equally disciplined people because of their leader. 
+The Division Leader reached this position about 20 years ago. They were a rising star in school, getting top marks, and could have chosen quite literally any division to join had they wanted to. It is out of their own desires that they ended up here.
+
+### Gameplay 
 Starts the game as the minister of safety. 
 
 ## Alina (Infrastructure Division Leader)
 ### Appearance
+
+Based on Annaelle's sketch. As a proud civil engineer, she is mostly in construction worker jacket. (Color may vary.)
+![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/8d278611-a58f-4ef9-adae-c33f978bb9d1)
+
 
 ### Personality
 The Division Leader is the one who advocates for the division overall; this would entail asking for funding from the government, premium access to facilities, things like that. The Division Leader tends to be the oldest former “rising star” of the division; when someone is particularly innovative, they are usually allowed to work until that creativity “dries up,” and later become the Infrastructure Division Leader, thus taking on administrative responsibilities. This is most certainly the case with the current Infrastructure Division Leader, who was lauded as someone with overwhelming potential in her youth and is now well-established and respected in the Station.
 	The current Division Leader is still an Engineer at heart, despite their responsibilities being administrative. It never really fit, but she’s trying her absolute best, and although as an administrator, she isn’t anything incredible, she certainly isn’t bad, either. However, this is through sheer effort; she spends long hours drafting messages and negotiation tactics with the other division leaders, the Mechanic, and the Controller and the Observer.
 
 
+## Robot (Role:???)
+### Appearance
+Based on Annaelle's sketch.
+
 ## Nestor (Bioengineering Division Leader)
+### Appearance
+Based on Annaelle's sketch. Lab coat. In his tool belt, attached a handheld hazardous chemical detector and a gas mask bag.
+![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/ebadf80e-2867-442a-ae26-57e3d1dd587f)
+![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/b5e17340-d56e-45d8-878a-740853b4a961)
+
+### Personality
+A sickly-looking man in his late forties, he looks older than his age because of the immense responsibilities heaped on him. Each year, his team’s budget gets cut a little bit more, but he still has to maintain the same production of food for the Station regardless. 
+Once an idealist and still a phenomenal biochemist, in the decade since he’s taken this position, he has since seen too much of human nature at its worst, but maybe that optimism in him could be revived by someone with the right vision.
 
 ## Mining Division Leader
+### Appearance
+Unsettling combination of a mining helmet (With a headlight and overall blue color for management role. We can talk about it if you want.) and a business suit. Carries a tremendously expensive gold watch and a notebook made out of real organic paper(!) to keep track of his contracts.
 
-## Safety Division Leader
+### Personality
+The Division Leader is very different from the other regular members. In fact, this is the division in which there is the largest disparity between the Leader and the rest of the division. This leader is greedy, uncaring, and just exists to organize the miners into teams for specific tasks. It’s not a particularly difficult job. This Division Leader is the one who came into power right after the union was ended, and is, in fact, the one who came up with the idea to have overseers from the Safety Division. 
 
 ## Interior Division Leader
+### Apperance
+In his very old gray office suit without much decoration, this guy looks quite humble. 
+
+### Personality
+The Interior Division Leader is, ironically, a rather cheerful and personable figure. This is a division that doesn’t need much besides the equivalent of some skilled laborers and a few buildings here and there, and it is essentially impossible to take too much power from them because of their administrative influence. This leader is a bit of an airhead when it comes to people, but frighteningly sharp and competent with regard to legislation in relation to the Interior Division. They have tried to help out the Mining Division personally, but always got outvoted by the others, especially because the leaders of the Industry and Mining Divisions, together, make sure to only toe the line of legal boundaries when it comes to workers’ rights, or lack thereof. Nonetheless, the Interior Division Leader is still trying to work for the interests of the miners.
+
 
 ## Industry Division Leader
+### Appearance
+
+He carries a heavy duty headset around his neck, safety glasses in one of the pockets of his toolbelt. He wears fancy brand-new jean apron every day to work, which signifies the irony of this character. Also wears a factory helmet, which is thinner than mining helmets and without headlight.
+![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/aceb9061-2b2e-4a72-8d79-04889f71a266)
+
+
+### Personality
+This Division Leader is a soft pragmatist. They love comfort and luxury, while also having the intelligence of an Engineer from the Infrastructure Division, so they focus on maximizing the latent potential of the Industry Division, which is what they have done for the past 15 years in this post. They are close friends with the leader of the Mining Division, because of the overlap between their jobs, and also have a bad history with the current leader of the Infrastructure Division, but nobody is sure why. Neither one of them will say, either, but they’re clearly the most antagonistic towards each other during meetings between division leaders.
 
 ## Education Division Leader
+
+### Appearance
+Just your favorite professor.
+
+### Personality
+The Education Division Leader is best described as the headmaster of a school. Formerly an Industry Division Leader, this person is only somewhat focused on the education of the students there, and does everything in their power to foster competition between students in order to produce the most intelligent people possible for the higher-tier divisions. The higher one scores in tests and/or grades, the better the classes they have access to, so it’s very momentum-heavy in terms of possibilities for education there. 
