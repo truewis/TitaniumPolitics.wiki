@@ -113,6 +113,9 @@ The bioengineering division grows a few different kinds of crops here. The farm 
 
 -Various devices on the top of the farm plots, to water them and measure the growth.
 ## Construction Yards
+
+The Infrastructure division workers assembles constructure materials here, which is then transported to the site. A large open area with a hoist is therefore required.
+
 ![_63c2ea3f-3358-4a60-abef-384d60e827c0](https://github.com/truewis/TitaniumPolitics/assets/22466647/9f2f6b0a-0926-4aa4-8a34-24f525888208)
 -Ceiling Hoists, you can blur the details.
 ![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/24aa4298-2a68-4997-8b21-9d9f4d1e4526)
@@ -120,6 +123,7 @@ The bioengineering division grows a few different kinds of crops here. The farm 
 
 ## Rescue Stations
 
+This is where safety division officers stay for duty. Other than rescuing people from the shafts and mines to hospitals, they maintain the order through force. 
 
 ## Hospital
 
