@@ -149,7 +149,11 @@ The safety officers working in these gates prevent discontent people of the uppe
 
 ## Mining School
 
+This is where they do basic training for miners, and educate managers of the mining and the infrastructure division. It consists of small classrooms and offices, so there is nothing particularly noticable.
+
 ## Tech School
+
+This is where they do basic training for construction workers, and educate managers of the bioengineering and the industry division. It consists of small classrooms and offices, so there is nothing particularly noticable.
 
 ## The Engine
 
