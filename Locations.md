@@ -123,10 +123,11 @@ The Infrastructure division workers assembles constructure materials here, which
 
 ## Rescue Stations
 
-This is where safety division officers stay for duty. Other than rescuing people from the shafts and mines to hospitals, they maintain the order through force. 
+This is where safety division officers stay for duty. Other than rescuing people from the shafts and mines to hospitals, they maintain the order through force. They cannot use weapons that may damage the station barriers, so the most common weapon is a baton. Rescue stations are heavily guarded, as they are often targeted by labor protests, gangs, and even political coups. 
 
 ## Hospital
 
+This is where doctors of the bioengineering division take care of injured people.
 
 ## Electrolysis Station
 
@@ -136,7 +137,12 @@ Here is where huge amount of water is electrolysed to produce oxygen every hour.
 
 ## Recycle Facility
 
+This facility is a huge factory which processes several materials, but the most noticable facility here is the organic distiller, which is a 100ft high cylinderical apparatus which dissolves all organic waste produced in the station, including corpses, so that they can be reused.
+
 ## Security Check
+
+The safety officers working in these gates prevent discontent people of the upper station from entering the lower station. Weapons and other dangerous materials are also regulated. It is done similarly to modern airport security, except there is the large metal wall, the station barrier, in the between. The other direction is not as throughly checked.
+![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/d55fd49d-7842-4a76-88f0-6d0c2206f78c)
 
 ## Mining School
 
