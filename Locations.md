@@ -7,6 +7,9 @@
 
 
 ## Main Control Room
+
+A Large bunker with communication devices and conference rooms. Leaders of each division gather here every day, to hold a cabinet meeting. The triumvirate (The Controller, The Observer, and The Mechanic) also holds meeting here every day. This is the most heavily guarded and maintained facility in the station, and only essential workers can enter. Due to all the devices and security measures, space is extremely limited.
+
 ![mainControlRoom](https://github.com/truewis/TitaniumPolitics/assets/22466647/0b588a21-f1bd-47b6-8fef-b235229ff0ee)
 -3~4 Chairs for officers to sit on.
 
@@ -20,6 +23,9 @@
 
 
 ## Squares
+
+This is where normal people gather, the few open spaces in the station. Squares consist of multiple levels, but its reach is limited by barriers.
+
 ![squareNorth](https://github.com/truewis/TitaniumPolitics/assets/22466647/ade4c03e-f932-481e-87b0-3ed499dc1cc1)
 -Consists of a large open void, multiple levels visible.
 
@@ -30,6 +36,9 @@
 -A large open area at the lowest level for people to gather.
 
 ## Markets
+
+This is where the Industry diviison sell their products. The largest market is in the upper station, where they sell mediocre but affodable products. Rich people in the lower station also has a market, albeit much smaller and specific.
+
 ![market](https://github.com/truewis/TitaniumPolitics/assets/22466647/95772455-c339-42b8-bae9-6992131553a2)
 -Dim unrecognizable figures of people walking by
 
@@ -40,6 +49,9 @@
 -The ceiling is very high, and there are bridges connecting the two sides.
 
 ## The Observatory
+
+This is where The Observer stays most of the time. No one is interested in the outer space anymore, so the facility is empty otherwise. This facility does not require human maintanance.
+
 ![observatory](https://github.com/truewis/TitaniumPolitics/assets/22466647/f3ceb3f7-1da1-43c7-8e7d-fbe8537cb0b6)
 -References:
 ![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/ec846d8d-92ff-4247-b3bc-8825e516b782)
@@ -54,6 +66,9 @@
 -Bunch of wires leading to the main telescope.
 
 ## Reservoirs
+
+This is where they store water and other critical substances. Due to the limited space of the station, several toxic and inflammable materials are stored in proximity, which has resulted in several catastrophic accidents.
+
 ![_b8204691-f0b6-4b94-8f37-4f29966a1b29](https://github.com/truewis/TitaniumPolitics/assets/22466647/f961189e-8a80-4697-aae2-9880ea6998dd)
 -An array of liquid tanks, each of them the size of a small car and round rectangular shape.
 
@@ -65,6 +80,11 @@
 
 
 ## Excavation Shafts
+
+This is where the excavation workers dig in to the core. What they dig is mostly common rock (SiO2), but sometimes other minerals, and in a few lucky incidencts, the remains of the facilities forgotten long time ago. The remains are gutted and transported to the habitable zone, to supply construction projects. Temperature drops quickly outside the habitable zone, and the lack of oxygen and the sense of direction renders these shafts extremely dangerous. The most useful material found here is ice methane, which is used to grow plants, the only reliable way to sustain life in the station.
+
+The engine is in the relatively shallow section of one of the shafts.
+
 ![redMine](https://github.com/truewis/TitaniumPolitics/assets/22466647/70b7ee8d-3773-4ed0-bc16-8252e1f7b79a)
 -A long vertical elevator shaft, supported by an array of truss beams:
 ![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/6faed83f-1566-40d8-bffb-dc7a8da094ab)
@@ -72,7 +92,20 @@
 
 -An array of pipes going down on the wall of the chasm, connecting gas flow and electricity across various levels of the mine.   
 
+## Asteroid Mines
+
+Normal rock asteroids (SiO2) in the outer space are useless and only a threat to the station. However, metal asteroids have a significant amount of precious metals such as gold and iridium, which is of limited supply in the station. Thus, whenevere feasible, they are captured with a magnetic field, docked to one of the openings in the Impact Barrier, and then workers access these openings through an airlock. Mining an asteroid is a dangerous job, as artificial gravity is pulling everything right out to the opening. A breach in the airlock is especially catastrophic, wiping everything in the upper station near the airlock.
+
+![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/c9ae83cd-1601-4b26-b862-82719ad2bf5d)
+It will require more support than the above image, as the artificial gravity exists in our station.
+
+![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/461545c1-886d-4a63-97c7-b0b461cdfb6a)
+This crane might be a helpful reference.
+
 ## Farms
+
+The bioengineering division grows a few different kinds of crops here. The farm is next to one of the water reservoirs.
+
 ![farm](https://github.com/truewis/TitaniumPolitics/assets/22466647/90746f5d-5fb5-4d45-8be8-64eb1a48de11)
 -A long array of Hydroponic farm plots
 
@@ -93,6 +126,10 @@
 
 ## Electrolysis Station
 
+Here is where huge amount of water is electrolysed to produce oxygen every hour. Water flows in, and Oxygen and Hydrogen flows out. Also has a  huge power source and an emergency battery system.
+![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/83b90c1e-dfb7-49ed-be7e-986d4920cb05)
+
+
 ## Recycle Facility
 
 ## Security Check
@@ -102,3 +139,5 @@
 ## Tech School
 
 ## The Engine
+
+The engine is in the relatively shallow section of one of the shafts. It is supposedly one of the many generators that the ancestors used when they had access to the entire asteriod, but it is the only functional one now. The heat generated by the engine is transported to the habitable zone, and it is the only thing that keeps the station from freezing to death.
