@@ -27,6 +27,7 @@ A Large bunker with communication devices and conference rooms. Leaders of each 
 This is where normal people gather, the few open spaces in the station. Squares consist of multiple levels, but its reach is limited by barriers.
 
 ![squareNorth](https://github.com/truewis/TitaniumPolitics/assets/22466647/ade4c03e-f932-481e-87b0-3ed499dc1cc1)
+
 -Consists of a large open void, multiple levels visible.
 
 -A couple of elevator shafts, connecting the levels.
@@ -40,6 +41,7 @@ This is where normal people gather, the few open spaces in the station. Squares 
 This is where the Industry diviison sell their products. The largest market is in the upper station, where they sell mediocre but affodable products. Rich people in the lower station also has a market, albeit much smaller and specific.
 
 ![market](https://github.com/truewis/TitaniumPolitics/assets/22466647/95772455-c339-42b8-bae9-6992131553a2)
+
 -Dim unrecognizable figures of people walking by
 
 -Each store is lit, display of unrecognizable stuff they sell
@@ -53,6 +55,7 @@ This is where the Industry diviison sell their products. The largest market is i
 This is where The Observer stays most of the time. No one is interested in the outer space anymore, so the facility is empty otherwise. This facility does not require human maintanance.
 
 ![observatory](https://github.com/truewis/TitaniumPolitics/assets/22466647/f3ceb3f7-1da1-43c7-8e7d-fbe8537cb0b6)
+
 -References:
 ![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/ec846d8d-92ff-4247-b3bc-8825e516b782)
 ![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/789d83f6-fc9b-4897-8604-d282ae2c01d2)
@@ -70,6 +73,7 @@ This is where The Observer stays most of the time. No one is interested in the o
 This is where they store water and other critical substances. Due to the limited space of the station, several toxic and inflammable materials are stored in proximity, which has resulted in several catastrophic accidents.
 
 ![_b8204691-f0b6-4b94-8f37-4f29966a1b29](https://github.com/truewis/TitaniumPolitics/assets/22466647/f961189e-8a80-4697-aae2-9880ea6998dd)
+
 -An array of liquid tanks, each of them the size of a small car and round rectangular shape.
 
 -Pipes behind the tanks, connecting them.
@@ -86,8 +90,10 @@ This is where the excavation workers dig in to the core. What they dig is mostly
 The engine is in the relatively shallow section of one of the shafts.
 
 ![redMine](https://github.com/truewis/TitaniumPolitics/assets/22466647/70b7ee8d-3773-4ed0-bc16-8252e1f7b79a)
+
 -A long vertical elevator shaft, supported by an array of truss beams:
 ![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/6faed83f-1566-40d8-bffb-dc7a8da094ab)
+
 -The bottom of the shaft vanishes into the darkness.
 
 -An array of pipes going down on the wall of the chasm, connecting gas flow and electricity across various levels of the mine.   
@@ -97,9 +103,11 @@ The engine is in the relatively shallow section of one of the shafts.
 Normal rock asteroids (SiO2) in the outer space are useless and only a threat to the station. However, metal asteroids have a significant amount of precious metals such as gold and iridium, which is of limited supply in the station. Thus, whenevere feasible, they are captured with a magnetic field, docked to one of the openings in the Impact Barrier, and then workers access these openings through an airlock. Mining an asteroid is a dangerous job, as artificial gravity is pulling everything right out to the opening. A breach in the airlock is especially catastrophic, wiping everything in the upper station near the airlock.
 
 ![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/c9ae83cd-1601-4b26-b862-82719ad2bf5d)
+
 It will require more support than the above image, as the artificial gravity exists in our station.
 
 ![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/461545c1-886d-4a63-97c7-b0b461cdfb6a)
+
 This crane might be a helpful reference.
 
 ## Farms
@@ -107,6 +115,7 @@ This crane might be a helpful reference.
 The bioengineering division grows a few different kinds of crops here. The farm is next to one of the water reservoirs.
 
 ![farm](https://github.com/truewis/TitaniumPolitics/assets/22466647/90746f5d-5fb5-4d45-8be8-64eb1a48de11)
+
 -A long array of Hydroponic farm plots
 
 -Ceiling light to keep the plants alive
@@ -117,7 +126,9 @@ The bioengineering division grows a few different kinds of crops here. The farm 
 The Infrastructure division workers assembles constructure materials here, which is then transported to the site. A large open area with a hoist is therefore required.
 
 ![_63c2ea3f-3358-4a60-abef-384d60e827c0](https://github.com/truewis/TitaniumPolitics/assets/22466647/9f2f6b0a-0926-4aa4-8a34-24f525888208)
--Ceiling Hoists, you can blur the details.
+
+Ceiling Hoists, you can blur the details.
+
 ![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/24aa4298-2a68-4997-8b21-9d9f4d1e4526)
 ![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/2dc3765d-4d56-4089-821b-07ca8416ed0f)
 
@@ -154,6 +165,10 @@ This is where they do basic training for miners, and educate managers of the min
 ## Tech School
 
 This is where they do basic training for construction workers, and educate managers of the bioengineering and the industry division. It consists of small classrooms and offices, so there is nothing particularly noticable.
+
+![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/8df9b59e-8bb6-44ec-89f5-8a6ebd1d8f9e)
+
+This image might be helpful, but is not a hard referecence.
 
 ## The Engine
 
