@@ -1,3 +1,11 @@
+# Overview
+![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/a14c6c3d-bb31-413c-9b04-9fccb309f922)
+![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/28799242-3176-4903-ae38-0570167f19b9)
+![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/54c1fad4-9316-4d83-801d-06b140931363)
+![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/5001f377-2b6f-4333-b092-6eb14d5bff83)
+![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/d978dc1e-1b0b-4434-b866-c5840c108c93)
+
+
 ## Main Control Room
 ![mainControlRoom](https://github.com/truewis/TitaniumPolitics/assets/22466647/0b588a21-f1bd-47b6-8fef-b235229ff0ee)
 -3~4 Chairs for officers to sit on.
