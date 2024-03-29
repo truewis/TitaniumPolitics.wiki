@@ -1,9 +1,10 @@
 # Overview
-![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/3b7b4818-e736-4677-a1a3-24ce44d2e938)
-![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/6ecc21cc-6f84-4b93-b561-133c068b0203)
-![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/0d672efc-6f83-4df6-a48f-8c05abea8814)
-![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/2586cb50-4b51-42b5-83cc-12e46bc58289)
-![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/86c5c052-a1c1-4adb-9fd3-7d21f4327953)
+![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/8b84fb8e-05f9-451a-9e94-acb730f3286c)
+![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/e20369fb-8895-4db9-9e60-55e8fee7f482)
+![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/1243a0f2-6c6c-470e-b122-b313d5488109)
+![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/2dfb8cfa-fdfa-48d0-93de-ef817880cf33)
+![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/80168862-6492-4a00-ba00-681cd87e26d6)
+
 
 
 ## Main Control Room
