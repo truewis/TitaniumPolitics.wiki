@@ -1,6 +1,6 @@
 Welcome to the TitaniumPolitics wiki!
 
-# Project goal of this quarter (~March 2024)
+# Project goal of this quarter (~May 2024)
 
 Have a vertical slice of the game.
 
