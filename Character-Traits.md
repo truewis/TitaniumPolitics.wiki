@@ -1,3 +1,4 @@
+Each trait has a corresponding set of events that can be triggered, and appears in the character's mind map.  
 
 # Vindicator
 Once hated by this character, it is harder to restore the mutuality from this character.
