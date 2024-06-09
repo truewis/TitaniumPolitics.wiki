@@ -8,9 +8,13 @@ More likely to use violent methods against opponents.
 
 1b. You can collect information about this npc and give them to the vindicator. 
 
+1c. This character is found in one of the squares, condemning their opponent.
+
 # Opportunist
 This character likes all people of power, hates people without power.
 
+## Events
+1. This character is found in the MCR, talking with the Mechanic. 
 # Technician
 
 # Night Owl
