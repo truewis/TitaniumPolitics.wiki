@@ -1,6 +1,6 @@
 # Triumvirate
 0. Consists of The Mechanic, The Controller, The Observer.
-1. The Mechanic is elected by the general public. Anyone who certifies as a mechanic (note the lowercase m) is eligible. The term is 60 days.
+1. The Mechanic is elected by the general public. Anyone who certifies as a technician is eligible. The term is 60 days.
 2. Resolve the budget every 15 days. If two of them do not approve, the cabinet has to make a new budget proposal.
 3. It can request hearings on various subjects, e.g. new cabinet members.
 4. It can impeach cabinet members if all two of them agree.
@@ -8,5 +8,11 @@
 
 # The cabinet
 0. Consists of leaders of divisions.
-1. Division leaders are elected within each division. They have indefinite terms.
+1. Division leaders are elected within each division.
 2. Propose the budget every 15 days.
+
+# Divisions
+0. Each location is managed by a division.
+1. Division leader allocates resources and workers of all locations under the division.
+2. Leaders are elected by a popular vote among the corresponding division members and have indefinite terms.
+3. Election happens if the leader resigns, be elected to the mechanic, be impeached, or cannot function anymore. 
