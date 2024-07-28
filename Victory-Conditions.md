@@ -1,4 +1,4 @@
-There are three different victories.
+There are three different victories. They are not within the scope of the current development plan.
 # Repair
 Fix the broken generator.
 
