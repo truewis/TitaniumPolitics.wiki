@@ -38,6 +38,16 @@ We need AI agents to compete with the player character to win positions. Current
 We have Locations UI, Apparatus UI for each place, Information UI, and home UI for sleeping, eating, and managing personal resources.
 UIs must be further polished.
 
+## Writing
+
+Writing is presented in two forms, as events and as text bubbles.
+
+
+Each event consists of a dialogue, which is presented in a typical format where portraits are displayed and the player can view the next line by tapping space bar or the screen. For the sake of simplicity, the outcome of each dialogue is fixed and no dialogue options exist. However, events are only played when their conditions are met; you can control the flow of the plot by specifying event conditions.
+
+
+Text bubbles are shown above character portraits in meetings. Compared to events, the lines are shorter, and intended to be used for repeated lines. You can also specify the condition, e.g. so that it only appears when a specific character is in the meeting.
+
 ## Sound and Music
 
 Currently each place has a corresponding sound clip (~1s long). Two background soundtracks exist in game.
