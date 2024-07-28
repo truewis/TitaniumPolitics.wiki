@@ -27,6 +27,8 @@ The game begins with the player character joining the infrastructure division. T
 
 After the election, the player will learn how to manage the division. This is not a scope of the current quarter.
 
+Read [Politics Overview](https://github.com/truewis/TitaniumPolitics/wiki/Politics-overview/) for more information.
+
 ## AI
 
 We need AI agents to compete with the player character to win positions. Currently they handle daily routines like attending meetings and fulfilling personal needs (food, etc).
