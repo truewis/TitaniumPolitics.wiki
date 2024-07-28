@@ -10,6 +10,8 @@ We will have six different characters with corresponding portraits: The player c
 
 We have a lot more characters in game currently. They can reuse existing assets or use AI generated assets for now.
 
+Read [Characters Page](https://github.com/truewis/TitaniumPolitics/wiki/Characters) for more information.
+
 ## Places
 
 We will have functional mines, reservoirs, farms, hangers, the generator, the main control room, and the observatory.
