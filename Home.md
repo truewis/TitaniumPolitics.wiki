@@ -62,6 +62,8 @@ So, what is fun? According to the Theory of Fun, a player gradually masters a sk
 
 How is feedback implemented? Traditionally, the reward for mastering a skill set is that the player character "grows"—gaining abilities that allow them to explore a broader part of the world. In this game, that growth is represented by climbing the hierarchy. However, this approach greatly reduces replayability, since once a player has experienced everything the world has to offer, they may not feel compelled to start over.
 
-If rewards come in the form of unlocked abilities, what then is the penalty for a poor skill set? This is one of the eternal challenges in game design. In a classic rogue-like, failure means starting over. For some players, this creates a compelling and challenging environment; for others, it’s simply frustrating and tedious—even if the monotony is mitigated by a procedurally generated world with each new playthrough.
+Another reward is waiting for management nerds: new graphs and visually appealing control panels as you climb up the ladder of politics. You will be able to plot the manufacturing production, economy, population, estimation of political opinions, control the military and appoint middle managers using dedicated interfaces.
+
+If rewards come in the form of unlocked abilities and graphics, what then is the penalty for a poor skill set? This is one of the eternal challenges in game design. In a classic rogue-like, failure means starting over. For some players, this creates a compelling and challenging environment; for others, it’s simply frustrating and tedious—even if the monotony is mitigated by a procedurally generated world with each new playthrough.
 
 For this reason, many management games include a free save/load system, allowing players to undo their actions. This game will adopt a similar feature—but with a twist: creating a save will cost in-game time, to prevent infinite dice-rerolling.
