@@ -1,6 +1,6 @@
 Welcome to the TitaniumPolitics wiki!
 
-# Project goal of this quarter (~August 2024)
+# Project goal of this quarter (~August 2025)
 
 Finish a vertical slice of the game.
 
@@ -50,4 +50,18 @@ Text bubbles are shown above character portraits in meetings. Compared to events
 
 ## Sound and Music
 
-Currently each place has a corresponding sound clip (~1s long). Two background soundtracks exist in game.
+Currently each place has a corresponding sound clip (~1s long). Two background soundtracks exist in game, composed by Jinseo Park.
+
+## Core Values
+
+This game aims to deliver the experience of real-world human management. This is characterized by the stochastic unfolding of events, unpredictable yet somewhat reasonable non-playable characters, and complex interactions between characters.
+
+The main challenge in achieving this goal is making the game interesting. In the real world, politics isn't necessarily fun.
+
+So, what is fun? According to the Theory of Fun, a player gradually masters a skill set and receives feedback as they progress. In this game, the skill set involves not only allocating resources such as time and labor (as in other management games) but also inferring the hidden intentions and relationships between characters based on the available evidence.
+
+How is feedback implemented? Traditionally, the reward for mastering a skill set is that the player character "grows"—gaining abilities that allow them to explore a broader part of the world. In this game, that growth is represented by climbing the hierarchy. However, this approach greatly reduces replayability, since once a player has experienced everything the world has to offer, they may not feel compelled to start over.
+
+If rewards come in the form of unlocked abilities, what then is the penalty for a poor skill set? This is one of the eternal challenges in game design. In a classic rogue-like, failure means starting over. For some players, this creates a compelling and challenging environment; for others, it’s simply frustrating and tedious—even if the monotony is mitigated by a procedurally generated world with each new playthrough.
+
+For this reason, many management games include a free save/load system, allowing players to undo their actions. This game will adopt a similar feature—but with a twist: creating a save will cost in-game time, to prevent infinite dice-rerolling.
