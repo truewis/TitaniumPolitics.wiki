@@ -3,7 +3,7 @@
 1. The Mechanic is elected by the general public. Anyone who certifies as a technician is eligible. The term is 60 days.
 2. Resolve the budget every 15 days. If two of them do not approve, the cabinet has to make a new budget proposal.
 3. It can request hearings on various subjects, e.g. new cabinet members.
-4. It can impeach cabinet members if all two of them agree.
+4. It can fire cabinet members if all two of them agree.
 5. The observer rarely exercises her power as a member of the triumvirate.
 
 # The cabinet
@@ -15,9 +15,13 @@
 0. Each location is managed by a division.
 1. Division leader allocates resources and workers of all locations under the division.
 2. Leaders are elected by a popular vote among the corresponding division members and have indefinite terms.
+2.1. On the other hand, leaders can replace their workplace managers. 
 3. Election happens if the leader resigns, be elected to the mechanic, be impeached, or cannot function anymore. 
 4. Division members gather daily at division headquarters. Usually, the leader give the work orders, and the member reports back.
 
 # Workplace managers
 0. Workplace managers are direct reports of the division leader, and manage individual workplaces.
 1. They have the full authority over the place they manage. They allocate resources, set work hours and manage workers.
+
+# Firing.
+0. Currently, firing means death. This is subject to debate in the future development of the game.
