@@ -15,9 +15,9 @@
 0. Each location is managed by a division.
 1. Division leader allocates resources and workers of all locations under the division.
 2. Leaders are elected by a popular vote among the corresponding division members and have indefinite terms.
-2.1. On the other hand, leaders can replace their workplace managers. 
-3. Election happens if the leader resigns, be elected to the mechanic, be impeached, or cannot function anymore. 
+3. Election happens if the leader resigns, be elected to the mechanic, is fired, or cannot function anymore. 
 4. Division members gather daily at division headquarters. Usually, the leader give the work orders, and the member reports back.
+5. Members can be fired by majority voting.
 
 # Workplace managers
 0. Workplace managers are direct reports of the division leader, and manage individual workplaces.
