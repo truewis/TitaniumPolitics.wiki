@@ -6,7 +6,7 @@ This is the division that deals with the running of the Station; in particular, 
 
 
 ## BioEngineering Division:
-	This is the division that, on paper, is meant to create medicine, medical supplies, and grow food for the citizens of The Station. In reality, it’s more accurate to say that it’s a small group of extremely overworked people barely scraping together enough nutrition for the entire station to survive. In terms of medical supplies, they’re running low, but don’t yet have to make the choice between healthcare and sustenance. Over the course of the game, this could become an issue the protagonist has to deal with.
+This is the division that, on paper, is meant to create medicine, medical supplies, and grow food for the citizens of The Station. In reality, it’s more accurate to say that it’s a small group of extremely overworked people barely scraping together enough nutrition for the entire station to survive. In terms of medical supplies, they’re running low, but don’t yet have to make the choice between healthcare and sustenance. Over the course of the game, this could become an issue the protagonist has to deal with.
 	
 Division Leader
 	Bioengineering is headed by a man named Nestor (working name). A sickly-looking man in his late forties, he looks older than his age because of the immense responsibilities heaped on him. Each year, his team’s budget gets cut a little bit more, but he still has to maintain the same production of food for the Station regardless. 
