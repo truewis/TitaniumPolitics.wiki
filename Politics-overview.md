@@ -17,3 +17,7 @@
 2. Leaders are elected by a popular vote among the corresponding division members and have indefinite terms.
 3. Election happens if the leader resigns, be elected to the mechanic, be impeached, or cannot function anymore. 
 4. Division members gather daily at division headquarters. Usually, the leader give the work orders, and the member reports back.
+
+# Workplace managers
+0. Workplace managers are direct reports of the division leader, and manage individual workplaces.
+1. They have the full authority over the place they manage. They allocate resources, set work hours and manage workers.
