@@ -5,6 +5,23 @@
 ![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/2dfb8cfa-fdfa-48d0-93de-ef817880cf33)
 ![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/80168862-6492-4a00-ba00-681cd87e26d6)
 
+## The Station
+
+The Station is essentially a small town of about 10,000 people living on an asteroid for so long that they have no memories as to their true origins as humans. To them, we came from somewhere, but no real clue where.
+The entire space is split roughly into two main parts: the Upper Station, and the Lower Station. The Upper Station is, by and by, significantly less wealthy than the Lower Station, because the Lower Station is closer to the mines that go into the asteroid and has all of the machinery/resources required for survival. 
+
+
+## The Upper Station
+
+	The Upper Station houses about 6,000 people in total. In general, the closer you are to the edge of the station, the poorer you are; due to decay of facilities over time, the Station’s resistance against stray objects hitting its surface has decreased significantly, to the extent that those who live right on the side of the Upper Station can die from the impact.
+	Many of the workers here are manual laborers for the mines, which will be expanded upon in the mines section.
+	Along with all of this is the crime in the area. Laborers currently work 7 days a week and are inches away from being slaves to the mines. 10 years ago, there was a miners’ union, but ever since the sudden proliferation of Clover (working name), all of that has stopped, and many of the laborers need some of it just to get through the day.
+
+## The Lower Station
+
+	The Lower Station houses the remaining 4,000 people. Unlike the Upper Station, in the Lower Station, the most powerful individuals live right in the center of it- approximately ¾ the distance from the edge of The Station to the entries of the mines. This is where we have the most job diversity.
+	People here range from skilled laborers all the way to significant governmental figures and scientists, and each industry is extremely small. 
+	First is the division system, which can be found below. 
 
 
 ## Main Control Room
