@@ -22,7 +22,7 @@ The Division Leader is very different from the other regular members. In fact, t
 
 
 ## Safety Division
-	Unique action: Close(Anywhere)
+	Unique action: Close(Anywhere), Imprison(TBD)
 This is the division most directly responsible for the general safety of the populace. There’s not much crime here - it’s too small for that - but when there is, the consequences are swift and merciless. Nobody knows exactly what happens when someone is taken away for questioning except that they end up working as one of the miners afterward. 
 The officers mainly work in conjunction with the miners as overseers, with rather limited resources invested into the general population, and little of that in the Outer Station, which is ironically where safety is most needed. 
 The Safety Division Leader:
