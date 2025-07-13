@@ -56,12 +56,11 @@ This is where commoners gather, one of the few open spaces in the station. Squar
 
 ### In game description
 
-Standing in the heart of each decks, the upper and lower public square is built upon firm beams of tempered titanium. The square itself is a relic of ambition, once envisioned as a nexus of hope, trade, and culture when the station first breached the void over a century ago. Now, it is a place where the past hums through the vents and shadows fall long in dim flickering artificial lights. Still, you can occasionally hear children playing and merchants humming, oblivious to the gloomy future that awaits them.......
+Standing in the heart of each deck, the upper and lower public squares are built upon firm beams of tempered titanium. The squares themselves are relics of ambition, once envisioned as nexuses of hope, trade, and culture when the station first breached the void over a century ago. Now, they are places where the past hums through the vents, and shadows fall long in the dim, flickering artificial light. Still, you can occasionally hear children playing and merchants humming—oblivious to the gloomy future that awaits them.
 
-Like most of the megastructures of the station, the squares stood there far before any remaining historical records. It is thought that the squares are build during expansion phases of the station, by demolishing the internal structures, to give way to passengers and cargo. They are the first civic spaces ever attempted at scale. Its design was bold: a circular platform ringed by skeletal scaffolding and faded banners from the United Earth Accord, suspended above a null-field that simulates gravity only intermittently. The ground—a tessellation of dark alloy tiles—bears the scuff marks of countless boots, wheels, and dreams worn thin. In the center, a cracked plinth bears the words Vox Unitas—its meaning long forgotten by most who pass it.
+Like most of the station’s megastructures, the squares stood long before any surviving historical records. It is thought they were built during the station’s expansion phases by demolishing internal structures to make way for passengers and cargo. They were the first civic spaces ever attempted at such scale. Their design was bold: circular corridors ringing a vast void, above which elevator shafts hang suspended at unimaginable heights. The ground—a tessellation of dark alloy tiles—bears the scuff marks of countless boots, wheels, and dreams worn thin.
 
-Around the edges, rusted vendor stalls and information kiosks stand dormant, watched over by glitching surveillance drones that stutter in their patrols. A constant low-frequency hum pulses from deep within the station’s core, like the breath of something immense and ancient beneath the surface.
-
+Around the edges, rusted vendor stalls and dormant information kiosks linger, though some still seem to be running. A constant low-frequency hum pulses from deep within the station’s core, like the breath of something immense and ancient beneath the surface.
 
 It is a place where silence has weight, and time feels paused—as if waiting for something to return. Or awaken.
 
@@ -78,6 +77,21 @@ This is where the Industry diviison sell their products. The largest market is i
 -The long corridor of stores fades away.
 
 -The ceiling is very high, and there are bridges connecting the two sides.
+
+### In game description
+
+Tucked between the arteries of transit and the veins of maintenance shafts, the Industrial Division’s market sprawls in subdued anonymity. The largest of these is set in the upper station—an expansive corridor where rows of utilitarian shops offer products of dubious quality but undeniable affordability. This is where function supersedes form, where practicality is packaged in cheap polymer casings and stamped with corporate seals that mean little, if anything at all.
+
+Down below, in the lower decks where oxygen flows richer and the pressure of life feels less mechanical, a much smaller market exists—exclusively for the elite. There, selection trumps necessity. The shelves are sparse, but the offerings precise: rare tools, tailored implants, and items whispered about in catalogs long discontinued. The wealth down here buys specificity, not abundance.
+
+The market corridors stretch on endlessly—or so it seems. Each store glows under its own pocket of light, revealing blurred silhouettes of goods too strange or obsolete to recognize. Holographic tags flicker, illegible or misleading. Dim figures pass by, heads down, their outlines warped by dust in the air and the old glass of surveillance domes.
+
+Above, the ceiling disappears into shadow. Metal bridges crisscross high overhead, their undersides lined with rusted conduit and forgotten signage. Occasionally, a figure moves across them—quiet, unhurried—never stopping, never looking down.
+
+The corridor narrows in the distance, fading into a vanishing point where light fails and memory falters. This is not a place built to welcome; it endures, trades, and breathes in silence.
+
+And beneath the dull hum of ventilation and old machinery, one might swear they hear the market whisper—bartering not just in goods, but in time lost and futures bartered away.
+
 
 ## The Observatory
 
@@ -96,6 +110,24 @@ This is where The Observer stays most of the time. No one is interested in the o
 -A slot open in the ceiling, looking toward the outer space.
 
 -Bunch of wires leading to the main telescope.
+
+### In game description
+
+High above the habitation rings, in a region of the station where few lights reach and fewer footsteps echo, lies the forgotten observatory. It was once known as the Celestial Aperture, though that name has long since slipped from station directories and memory alike. No one comes here anymore—not because it’s sealed, but because no one cares to look outward.
+
+Inside, the facility operates in silence. It has no need for human maintenance; its circuits hum with inherited purpose, long after its creators stopped asking the stars for answers. The space is immense and cold, the kind of cold that feels like time stopped breathing. A lattice of blackened trusses cradles the high, spherical ceiling, from which a singular aperture remains eternally open—a wound gazing into space that no longer draws wonder.
+
+At the chamber’s center, the main telescope rests like some ancient sentinel. A massive cylindrical eye, its surface dulled by decades of neglect, is held aloft by articulated robotic arms. The arms twitch occasionally, calibrating unseen mechanisms, responding to no operator. A tangle of thick cables coils at its base, feeding it data, or perhaps draining it of something more ephemeral.
+
+The only presence here is The Observer. No one knows who—or what—they are anymore. Some say they were assigned; others claim they volunteered. Now, they simply are. Seen only in shadows and distant reflections, they linger beside the telescope for hours—or days—gazing through it, though what they hope to find in the dark, uncaring void remains unknown.
+
+The station forgot the stars long ago. Industry, commerce, and containment took precedence. The Observatory was left behind, sealed in irrelevance, its original mission buried beneath layers of obsolete protocols.
+
+Yet still, The Observer remains.
+
+And the telescope moves.
+
+And the stars, perhaps, still look back.
 
 ## Reservoirs
 
@@ -125,7 +157,21 @@ The engine is in the relatively shallow section of one of the shafts.
 
 -The bottom of the shaft vanishes into the darkness.
 
--An array of pipes going down on the wall of the chasm, connecting gas flow and electricity across various levels of the mine.   
+-An array of pipes going down on the wall of the chasm, connecting gas flow and electricity across various levels of the mine.
+
+### In game description
+
+Deep beneath the oxygen-rich corridors of the habitable zones, past the last pressure seal and the flickering hazard lights, the excavation shafts plunge into the belly of the station. They call it the Red Mine—not for the rock, but for the color the light takes when filtered through dust, rust, and atmosphere grown thin.
+
+The main elevator shaft drops vertically into the unknown, framed by a lattice of corroded truss beams that groan with every vibration. Its walls are threaded with thick, frost-laced piping—arteries of gas, coolant, and power—feeding the lower levels where machines dig endlessly through strata of compressed silica. Most of it is worthless—just common rock—but now and then, the drills strike something different: dense minerals, volatile ices, or the twisted remains of structures thought long erased.
+
+No one speaks of what these ruins once were. No records exist. No names survive. When the excavation teams uncover them, the procedure is simple: gut the remains, salvage anything structural, and ship it up to the construction stacks in the inner ring. Whatever purpose these facilities once served is irrelevant now. The station consumes history as easily as it consumes ore.
+
+The further down one goes, the more direction fades. Orientation becomes unreliable—compasses spin, gravity warps in places, and time seems to stagger. Outside the thin perimeter of pressurized corridors, the cold is absolute. Ice forms in layers, sharp and blue, choking machinery and slowing breath. Even the most experienced workers admit they sometimes hear things in the shaft: faint knocking, distant machinery long since shut down, voices not carried by comms.
+
+And yet, they keep digging. Because buried deep within this lifeless crust is the only thing that still matters—ice methane. Trapped in ancient pockets, it is the one element that makes life sustainable aboard the station. Without it, the biogardens wither, the oxygenators fail, and the illusion of self-sufficiency collapses.
+
+Near one of the shallower shafts sits the station’s secondary engine—an aging thermal core, half-sunk into the mine wall, held in place by scaffolds and neglect. It still burns. Still feeds heat into the lower veins of the station like a buried heart.
 
 ## Asteroid Mines
 
@@ -150,6 +196,7 @@ The bioengineering division grows a few different kinds of crops here. The farm 
 -Ceiling light to keep the plants alive
 
 -Various devices on the top of the farm plots, to water them and measure the growth.
+
 ## Construction Yards
 
 The Infrastructure division workers assembles constructure materials here, which is then transported to the site. A large open area with a hoist is therefore required.
@@ -160,6 +207,18 @@ Ceiling Hoists, you can blur the details.
 
 ![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/24aa4298-2a68-4997-8b21-9d9f4d1e4526)
 ![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/2dc3765d-4d56-4089-821b-07ca8416ed0f)
+
+### In game description
+
+Tucked against the outermost inner ring, far from the glass corridors and commerce halls, lies the Construction Yard—an expanse of steel platforms, suspended gantries, and scaffolds wrapped in an ever-settling haze of welding smoke and recycled air. It is not a place of beauty. It is a place of necessity, raw and skeletal, where the station builds itself in fits and fractures.
+
+The Yard never truly sleeps. Machines lurch and stammer through their endless routines—autonomous cranes groaning under the weight of prefabricated alloys, manipulators welding supports with bursts of light too bright for bare eyes. Human workers move among them, draped in insulated suits stained with grease and insulation foam, indistinguishable from one another behind visors fogged with their own breath. Their chatter is low and short, if it exists at all.
+
+Here, structures are born not from design, but improvisation—scavenged materials from old habitat pods, salvaged panels from gutted ruins deep in the mines, polymers synthesized from industrial waste. Blueprints exist only in fragments. The builders follow the whisper of directives that seem to change with each rotation cycle.
+
+Above, gantries form a web of steel veins stretching toward the void. Some lead to incomplete modules left hanging in zero gravity, others to nowhere at all—projects halted mid-construction, abandoned without explanation. A network of tether rails keeps crews from drifting off into the black, though not all of them return. Sometimes, tools are found wedged in beam joints. Sometimes, helmets.
+
+In the center of the Yard sits a rotating dry-dock where atmospheric pods and farming bays are assembled, or rather reassembled—most components are reworked from forgotten things. You can still see serial numbers etched into the undersides, crossed out, re-coded, and forgotten again. Somewhere beneath the deck plates, power flows from redirected lines that were never meant to be tapped. Occasionally, lights will flicker station-wide when the Yard draws too much.
 
 ## Rescue Stations
 
