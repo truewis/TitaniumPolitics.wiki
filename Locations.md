@@ -42,7 +42,7 @@ A Large bunker with communication devices and conference rooms. Leaders of each 
 
 ## Squares
 
-This is where normal people gather, the few open spaces in the station. Squares consist of multiple levels, but its reach is limited by barriers.
+This is where commoners gather, one of the few open spaces in the station. Squares consist of multiple levels, but its reach is limited by barriers.
 
 ![squareNorth](https://github.com/truewis/TitaniumPolitics/assets/22466647/ade4c03e-f932-481e-87b0-3ed499dc1cc1)
 
@@ -53,6 +53,17 @@ This is where normal people gather, the few open spaces in the station. Squares 
 -Dim unrecognizable figures of people walking by.
 
 -A large open area at the lowest level for people to gather.
+
+### In game description
+
+Standing in the heart of each decks, the upper and lower public square is built upon firm beams of tempered titanium. The square itself is a relic of ambition, once envisioned as a nexus of hope, trade, and culture when the station first breached the void over a century ago. Now, it is a place where the past hums through the vents and shadows fall long in dim flickering artificial lights. Still, you can occasionally hear children playing and merchants humming, oblivious to the gloomy future that awaits them.......
+
+Like most of the megastructures of the station, the squares stood there far before any remaining historical records. It is thought that the squares are build during expansion phases of the station, by demolishing the internal structures, to give way to passengers and cargo. They are the first civic spaces ever attempted at scale. Its design was bold: a circular platform ringed by skeletal scaffolding and faded banners from the United Earth Accord, suspended above a null-field that simulates gravity only intermittently. The ground—a tessellation of dark alloy tiles—bears the scuff marks of countless boots, wheels, and dreams worn thin. In the center, a cracked plinth bears the words Vox Unitas—its meaning long forgotten by most who pass it.
+
+Around the edges, rusted vendor stalls and information kiosks stand dormant, watched over by glitching surveillance drones that stutter in their patrols. A constant low-frequency hum pulses from deep within the station’s core, like the breath of something immense and ancient beneath the surface.
+
+
+It is a place where silence has weight, and time feels paused—as if waiting for something to return. Or awaken.
 
 ## Markets
 
