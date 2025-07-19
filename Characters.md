@@ -9,7 +9,7 @@ The Controller existed since the dawn of the station (which no living human can 
 It is a nonplayable character and does not compete to win.
 
 ## The Observer
-<img width="2400" height="3200" alt="observer" src="https://github.com/user-attachments/assets/53f327f6-7a0f-4dcc-9339-dc9156c00562" />
+<img width="600" height="800" alt="observer" src="https://github.com/user-attachments/assets/53f327f6-7a0f-4dcc-9339-dc9156c00562" />
 
 ### Appearance
 A cute girl humanoid robot, inspired by The Oracle in the Matrix movie.
@@ -19,7 +19,7 @@ The Observer existed since the dawn of the station (which no living human can tr
 It is a nonplayable character and does not compete to win.
 
 ## Alina (Infrastructure Division Leader)
-<img width="2400" height="3200" alt="default" src="https://github.com/user-attachments/assets/ba331b1a-650f-4592-8ca4-a5ec689d6171" />
+<img width="600" height="800" alt="default" src="https://github.com/user-attachments/assets/ba331b1a-650f-4592-8ca4-a5ec689d6171" />
 
 ### Appearance
 
