@@ -1,6 +1,5 @@
 ## The Controller
-
-<img width="2400" height="3200" alt="ctrler" src="https://github.com/user-attachments/assets/1b5cebb5-fe28-4538-a1ce-afeae4f52e93" />
+<img width="1200" height="1600" alt="ctrler" src="https://github.com/user-attachments/assets/1b5cebb5-fe28-4538-a1ce-afeae4f52e93" />
 
 ### Appearance
 A cute boy humanoid robot, inspired by The Little Prince.
