@@ -32,9 +32,9 @@ The Division Leader is the one who advocates for the division overall; this woul
 ### Gameplay 
 Starts the game as the minister of infrastructure. She retires from the game early, but serves as a guide to the core gameplay mechanisms. 
 
-## The Player Character
+## Rui (Playable Character)
 ### Appearance
-I don't want to specify their gender because it is not really relevant, so a unisex style is preferred.
+Young women with glasses.
 ### Personality
 they are an engineer who first discovered the fault in the station. The character is inspired by the typical UChicago student: nerdy and quiet, a bit hesitant to confront other people, privileged in terms of knowledge and education they have received.
 ### Gameplay
