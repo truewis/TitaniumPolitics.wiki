@@ -34,11 +34,13 @@ Starts the game as the minister of infrastructure. She retires from the game ear
 
 ## Rui (Playable Character)
 ### Appearance
-Young women with glasses.
+A woman in her twenties with a medium build, wearing glasses.
+
 ### Personality
-they are an engineer who first discovered the fault in the station. The character is inspired by the typical UChicago student: nerdy and quiet, a bit hesitant to confront other people, privileged in terms of knowledge and education they have received.
+Although she seems quiet and non-confrontational, she is actually quite arrogant, likely due to being hailed as a genius from a young age and having grown up wealthy. She has the talent to resolve the station’s impending catastrophe, but her lack of social awareness will likely frustrate the players who control her.
+
 ### Gameplay
-It has a "mechanic" trait which allows it to repair most of the apparatuses in the station. 
+Just recently hired into the facilities department, Rui is immediately assigned to a director thanks to her background. (In a station with a population of only ten thousand, a director is a very high-ranking position, just below the department head.) However, her abrasive personality causes all sorts of issues, and amidst the chaos, her superior, Alina, suddenly steps down.
 
 ## Safety Division Leader
 ### Appearance
