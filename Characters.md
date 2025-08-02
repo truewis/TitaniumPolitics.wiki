@@ -42,7 +42,17 @@ Although she seems quiet and non-confrontational, she is actually quite arrogant
 ### Gameplay
 Just recently hired into the facilities department, Rui is immediately assigned to a director thanks to her background. (In a station with a population of only ten thousand, a director is a very high-ranking position, just below the department head.) However, her abrasive personality causes all sorts of issues, and amidst the chaos, her superior, Alina, suddenly steps down.
 
-## Safety Division Leader
+## Krailin
+### Appearance
+A middle aged, short and muscular man.
+
+### Personality
+Charismatic
+
+### Gameplay
+
+
+## Astinomis (Safety Division Leader)
 ### Appearance
 a middle-aged politician. I haven't specified the gender yet, but it's planned to be determined, as it is not the protagonist and there is no need to leave every character in this game as non-gendered.
 ### Personality
@@ -51,9 +61,6 @@ The Division Leader reached this position about 20 years ago. They were a rising
 
 ### Gameplay 
 Starts the game as the minister of safety. 
-## Robot (Role:???)
-### Appearance
-Based on Annaelle's sketch.
 
 ## Nestor (Bioengineering Division Leader)
 ### Appearance
@@ -72,7 +79,7 @@ Unsettling combination of a mining helmet (With a headlight and overall blue col
 ### Personality
 The Division Leader is very different from the other regular members. In fact, this is the division in which there is the largest disparity between the Leader and the rest of the division. This leader is greedy, uncaring, and just exists to organize the miners into teams for specific tasks. It’s not a particularly difficult job. This Division Leader is the one who came into power right after the union was ended, and is, in fact, the one who came up with the idea to have overseers from the Safety Division. 
 
-## Interior Division Leader
+## Charles (Interior Division Leader)
 ### Apperance
 In his very old gray office suit without much decoration, this guy looks quite humble. 
 
