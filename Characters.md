@@ -44,13 +44,27 @@ Just recently hired into the facilities department, Rui is immediately assigned 
 
 ## Krailin
 ### Appearance
-A middle aged, short and muscular man.
+A short, muscular middle-aged man. He wears a grease-stained mechanic's jumpsuit and casually carries tools that look like they could kill someone. On top of that, he seems to be drunk for about half of his working hours...
 
 ### Personality
-Charismatic
+A living legend among the workers — someone who survived more than thirty years in the field with nothing but his own body and rose to the position of Facilities Department Manager. Despite his small stature and limited formal education, he possesses a strange charisma and a way with words that allows him to command those around him. He looks down on elite types like Rui who come from “academic” backgrounds, but he’s also a politically savvy figure who can fight all day and still drink with his rivals after work.
 
 ### Gameplay
+Krehin is resented by the other managers in the Facilities Department, but he’s the oldest among them and commands overwhelming support from the workers — even Alina doesn’t treat him lightly. After Alina retires, Krehin plays the part of an old man with no ambition in front of the other managers, but in truth, he’s plotting to take over the head of the department by rallying his supporters. And so, the election day approaches...
 
+_“Well, if I’m bein’ honest, our biggest problem is the other divisions gettin’ all uppity on us and thinkin’ they’re all important and such. You think they could survive without us? The best of the best of those Industry people, you think they’d be able to keep up with us? Hm? No. No, I don’t think so. But they feel strong when they’re all together, tellin’ each other how important they are and convincin’ themselves into believin’ they don’t need us as much as we need them. Funny thing is - everyone needs us. Including ourselves.”_
+
+## Veame
+### Appearance
+A tall man in his early 40s. He has sculpted, almost statuesque features and places great importance on maintaining a polished appearance. He wears a sharply tailored, glossy suit with squared shoulders, never bothering with any kind of safety gear. He’s particularly memorable for the distinctive smile he wears when looking down on others.
+
+### Personality
+Like Rui, he’s a graduate of the academy, but Rui has heard that during his school days, he was a notorious troublemaker who never studied. Despite that, he somehow graduated with top marks and now enjoys the fast track of the elite—prompting endless speculation and gossip. (He hails from one of the wealthiest families in the entire station.) His looks and lofty, academic tone have earned him favor among high-ranking officials, but in reality, he seems like little more than a flashy, empty shell with no real substance. If he has a weakness, it would likely be... romantic entanglements.
+
+### Gameplay
+Beme considers himself the ideal candidate for the next Head of Facilities—but of course, he would never say so openly. Despite years spent building connections with other department heads and influential politicians, he’s always been overshadowed by Alina’s accomplishments. When Alina unexpectedly resigns under mysterious circumstances, the position is finally within his reach. But just days before the election, a long-forgotten woman reappears... with a child in tow.
+
+_“Fundamentally, this is a role about collaboration and intercommunication. Truth be told, my main role in projects I have participated in or started over the past several years has revolved around ensuring effective communication between individuals and parties to maximize their efficiency and to make sure the overall vision was being well served. The transferability of those skills is paramount, and germane, in my eyes.”_
 
 ## Astinomis (Safety Division Leader)
 ### Appearance
