@@ -35,7 +35,7 @@ Starts the game as the minister of infrastructure. She retires from the game ear
 ## Rui (Playable Character)
 ### Appearance
 A woman in her twenties with a medium build, wearing glasses.
-
+<img width="400" height="800" alt="20250720 Truewis 01 Player Rui - 01" src="https://github.com/user-attachments/assets/9dc49e57-8f48-412d-a4b6-628efe13259a" />
 ### Personality
 Although she seems quiet and non-confrontational, she is actually quite arrogant, likely due to being hailed as a genius from a young age and having grown up wealthy. She has the talent to resolve the station’s impending catastrophe, but her lack of social awareness will likely frustrate the players who control her.
 
