@@ -23,5 +23,16 @@
 0. Workplace managers are direct reports of the division leader, and manage individual workplaces.
 1. They have the full authority over the place they manage. They allocate resources, set work hours and manage workers.
 
+# salary
+ideally, salaries must be distributed at the start of the quarter immediately. 
+Sometimes, there is not enough resource to pay salary, which is why
+salary action exists as a separate action.
+
+salary moves resources from the party home to the party members, excluding the party leader.
+
+cabinet, division, workplace parties pay their own members salary.
+
+
+
 # Firing.
 0. Currently, firing means death. This is subject to debate in the future development of the game.
