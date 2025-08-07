@@ -37,10 +37,10 @@ It should be noted that salary is only given with circulating resources.
 
 Laborers are not paid through salary action. They are paid hourly and their wages are included in apparatus operation cost.
 
-* Laborer pay: 0.1 kg ration/hour, nominal 12 kg ration/quarter(15 days)
-* Lv1 manager : 15 kg ration+ 10g phosphorite/quarter, egP = 25
-* Director: 30 kg ration + 30g phosphorite/quarter, egP = 60
-* Division Leader: 50 kg ration + 100g phosphorite/quarter, egP = 150
+* Laborer pay: 0.1 kg ration + 0.1 kg water/hour, nominal 12 kg ration + 12 kg water/quarter(15 days)
+* Lv1 manager : 15 kg ration + 15 kg water + 10g phosphorite/quarter, egP = 40
+* Director: 30 kg ration + 30 kg water + 30g phosphorite/quarter, egP = 90
+* Division Leader: 50 kg ration + 50 kg water + 100g phosphorite/quarter, egP = 200
 
 # Salary negotiation
 
