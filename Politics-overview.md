@@ -23,7 +23,7 @@
 0. Workplace managers are direct reports of the division leader, and manage individual workplaces.
 1. They have the full authority over the place they manage. They allocate resources, set work hours and manage workers.
 
-# salary
+# Salary
 ideally, salaries must be distributed at the start of the quarter immediately. 
 Sometimes, there is not enough resource to pay salary, which is why
 salary action exists as a separate action.
@@ -32,7 +32,19 @@ salary moves resources from the party home to the party members, excluding the p
 
 cabinet, division, workplace parties pay their own members salary.
 
+salary is paid with ration + phosphorite. Higher level managers generally receive more as phosphorite.
+It should be noted that salary is only given with circulating resources.
 
+Laborers are not paid through salary action. They are paid hourly and their wages are included in apparatus operation cost.
+
+Laborer pay: 0.1 kg ration/hour, nominal 12 kg ration/quarter(15 days)
+Lv1 manager : 15 kg ration+ 10g phosphorite/quarter, egP = 25
+Director: 30 kg ration + 30g phosphorite/quarter, egP = 60
+Division Leader: 50 kg ration + 100g phosphorite/quarter, egP = 150
+
+# Salary negotiation
+
+To be implemented......
 
 # Firing.
 0. Currently, firing means death. This is subject to debate in the future development of the game.
