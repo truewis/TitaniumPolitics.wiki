@@ -56,7 +56,7 @@ This is where commoners gather, one of the few open spaces in the station. Squar
 
 ### In game description
 
-Standing in the heart of each deck, the upper and lower public squares are built upon firm beams of tempered titanium. The squares themselves are relics of ambition, once envisioned as nexuses of hope, trade, and culture when the station first breached the void over a century ago. Now, they are places where the past hums through the vents, and shadows fall long in the dim, flickering artificial light. Still, you can occasionally hear children playing and merchants humming—oblivious to the gloomy future that awaits them.
+Standing in the heart of each deck, the upper and lower public squares are built upon firm beams of tempered titanium. The squares themselves are relics of ambition, once envisioned as hub of trade and culture. Now, they are places where the past hums through the vents, and shadows fall long in the dim, flickering artificial light. Still, you can occasionally hear children playing and merchants humming—oblivious to the gloomy future that awaits them.
 
 Like most of the station’s megastructures, the squares stood long before any surviving historical records. It is thought they were built during the station’s expansion phases by demolishing internal structures to make way for passengers and cargo. They were the first civic spaces ever attempted at such scale. Their design was bold: circular corridors ringing a vast void, above which elevator shafts hang suspended at unimaginable heights. The ground—a tessellation of dark alloy tiles—bears the scuff marks of countless boots, wheels, and dreams worn thin.
 
@@ -80,9 +80,11 @@ This is where the Industry diviison sell their products. The largest market is i
 
 ### In game description
 
-Tucked between the arteries of transit and the veins of maintenance shafts, the Industrial Division’s market sprawls in subdued anonymity. The largest of these is set in the upper station—an expansive corridor where rows of utilitarian shops offer products of dubious quality but undeniable affordability. This is where function supersedes form, where practicality is packaged in cheap polymer casings and stamped with corporate seals that mean little, if anything at all.
+Tucked between the arteries of transit and the veins of maintenance shafts, the market sprawls in subdued anonymity. The largest of these is set in the upper station—an expansive corridor where rows of utilitarian shops offer products of dubious quality but undeniable affordability. This is where function supersedes form, where practicality is packaged in cheap metal packages.
 
 Down below, in the lower decks where oxygen flows richer and the pressure of life feels less mechanical, a much smaller market exists—exclusively for the elite. There, selection trumps necessity. The shelves are sparse, but the offerings precise: rare tools, tailored implants, and items whispered about in catalogs long discontinued. The wealth down here buys specificity, not abundance.
+
+This is where people of dubious qualities get hired. You might be able to find a gem in the pile of rubble if you have sharp enough sense, though.
 
 The market corridors stretch on endlessly—or so it seems. Each store glows under its own pocket of light, revealing blurred silhouettes of goods too strange or obsolete to recognize. Holographic tags flicker, illegible or misleading. Dim figures pass by, heads down, their outlines warped by dust in the air and the old glass of surveillance domes.
 
@@ -131,7 +133,7 @@ And the stars, perhaps, still look back.
 
 ## Reservoirs
 
-This is where they store water and other critical substances. Due to the limited space of the station, several toxic and inflammable materials are stored in proximity, which has resulted in several catastrophic accidents.
+This is where they store water and other critical substances. Due to the limited space of the station, several toxic and inflammable materials are stored in proximity, which has resulted in several catastrophic accidents in the past. As long as they are properly staffed and inspected regularly, such accidents should not happen. 
 
 ![_b8204691-f0b6-4b94-8f37-4f29966a1b29](https://github.com/truewis/TitaniumPolitics/assets/22466647/f961189e-8a80-4697-aae2-9880ea6998dd)
 
@@ -169,7 +171,7 @@ No one speaks of what these ruins once were. No records exist. No names survive.
 
 The further down one goes, the more direction fades. Orientation becomes unreliable—compasses spin, gravity warps in places, and time seems to stagger. Outside the thin perimeter of pressurized corridors, the cold is absolute. Ice forms in layers, sharp and blue, choking machinery and slowing breath. Even the most experienced workers admit they sometimes hear things in the shaft: faint knocking, distant machinery long since shut down, voices not carried by comms.
 
-And yet, they keep digging. Because buried deep within this lifeless crust is the only thing that still matters—ice methane. Trapped in ancient pockets, it is the one element that makes life sustainable aboard the station. Without it, the biogardens wither, the oxygenators fail, and the illusion of self-sufficiency collapses.
+And yet, they keep digging. Because buried deep within this lifeless crust is the only thing that still matters—phosphorus. Trapped in ancient remainings and burial sites, it is the one element that makes life sustainable aboard the station. Without it, the biogardens wither, abominable diseases grow among the people, and the illusion of self-sufficiency collapses.
 
 Near one of the shallower shafts sits the station’s secondary engine—an aging thermal core, half-sunk into the mine wall, held in place by scaffolds and neglect. It still burns. Still feeds heat into the lower veins of the station like a buried heart.
 
