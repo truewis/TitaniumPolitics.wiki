@@ -3,13 +3,14 @@
 1. The Mechanic is elected by the general public. Anyone who certifies as a technician is eligible. The term is 60 days.
 2. Resolve the budget every 15 days. If two of them do not approve, the cabinet has to make a new budget proposal.
 3. It can request hearings on various subjects, e.g. new cabinet members.
-4. It can fire cabinet members if all two of them agree.
+4. It can fire cabinet members if two of them agree.
 5. The observer rarely exercises her power as a member of the triumvirate.
 
 # The cabinet
 0. Consists of leaders of divisions.
 1. Division leaders are elected within each division.
 2. Propose the budget every 15 days.
+3. Propose large infrastructure projects and allocates budgets for it.
 
 # Divisions
 0. Each location is managed by a division.
@@ -47,4 +48,9 @@ Laborers are not paid through salary action. They are paid hourly and their wage
 To be implemented......
 
 # Firing.
-0. Currently, firing means death. This is subject to debate in the future development of the game.
+0. Fired people are jobless, NPCs will wander in public spaces. They can be rehired.
+
+# Budget
+1. Once the stationwide budget is resolved, it is distributed to division homes.
+1.1 There is no "cache" for stationwide budget. Once stationwide budget is resolved, resources will be taken from specific places. Foods will be taken from farm, components from the workshop, and water from the reservoir.
+2. For now, resources are transferred freely within the division. In the future, each division will propose and resolve its budget separately.
