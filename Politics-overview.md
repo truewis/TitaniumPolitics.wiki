@@ -52,5 +52,7 @@ To be implemented......
 
 # Budget
 1. Once the stationwide budget is resolved, it is distributed to division homes.
+
 1.1 There is no "cache" for stationwide budget. Once stationwide budget is resolved, resources will be taken from specific places. Foods will be taken from farm, components from the workshop, and water from the reservoir.
+
 2. For now, resources are transferred freely within the division. In the future, each division will propose and resolve its budget separately.
