@@ -86,7 +86,7 @@ Based on Annaelle's sketch. Lab coat. In his tool belt, attached a handheld haza
 A sickly-looking man in his late forties, he looks older than his age because of the immense responsibilities heaped on him. Each year, his team’s budget gets cut a little bit more, but he still has to maintain the same production of food for the Station regardless. 
 Once an idealist and still a phenomenal biochemist, in the decade since he’s taken this position, he has since seen too much of human nature at its worst, but maybe that optimism in him could be revived by someone with the right vision.
 
-## Mining Division Leader
+## Maisarah (Mining Division Leader)
 ### Appearance
 Unsettling combination of a mining helmet (With a headlight and overall blue color for management role. We can talk about it if you want.) and a business suit. Carries a tremendously expensive gold watch and a notebook made out of real organic paper(!) to keep track of his contracts.
 
@@ -101,7 +101,7 @@ In his very old gray office suit without much decoration, this guy looks quite h
 The Interior Division Leader is, ironically, a rather cheerful and personable figure. This is a division that doesn’t need much besides the equivalent of some skilled laborers and a few buildings here and there, and it is essentially impossible to take too much power from them because of their administrative influence. This leader is a bit of an airhead when it comes to people, but frighteningly sharp and competent with regard to legislation in relation to the Interior Division. They have tried to help out the Mining Division personally, but always got outvoted by the others, especially because the leaders of the Industry and Mining Divisions, together, make sure to only toe the line of legal boundaries when it comes to workers’ rights, or lack thereof. Nonetheless, the Interior Division Leader is still trying to work for the interests of the miners.
 
 
-## Industry Division Leader
+## Hiroshi (Industry Division Leader)
 ### Appearance
 
 He carries a heavy duty headset around his neck, safety glasses in one of the pockets of his toolbelt. He wears fancy brand-new jean apron every day to work, which signifies the irony of this character. Also wears a factory helmet, which is thinner than mining helmets and without headlight.
@@ -111,7 +111,7 @@ He carries a heavy duty headset around his neck, safety glasses in one of the po
 ### Personality
 This Division Leader is a soft pragmatist. They love comfort and luxury, while also having the intelligence of an Engineer from the Infrastructure Division, so they focus on maximizing the latent potential of the Industry Division, which is what they have done for the past 15 years in this post. They are close friends with the leader of the Mining Division, because of the overlap between their jobs, and also have a bad history with the current leader of the Infrastructure Division, but nobody is sure why. Neither one of them will say, either, but they’re clearly the most antagonistic towards each other during meetings between division leaders.
 
-## Education Division Leader
+## Eugene (Education Division Leader)
 
 ### Appearance
 Just your favorite professor.
