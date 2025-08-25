@@ -76,7 +76,7 @@ I cannot delegate this to anyone else. The action must be the same instance.
 6. I was requested to arrest someone. It is important that I do it myself. The action must be the same instance.
 
 
-An action has resultingInfo(). If any resultingInfo of an action has positive compatibility with resultingInfo of the original action,
+Initial approach: An action has resultingInfo(). If any resultingInfo of an action has positive compatibility with resultingInfo of the original action,
 then this information serves as proof of work of the original action.
 
 But this is a bad idea. compatibility must have to be implemented with isProofOfWork, not the other way around.
