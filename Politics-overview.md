@@ -56,3 +56,33 @@ To be implemented......
 1.1 There is no "cache" for stationwide budget. Once stationwide budget is resolved, resources will be taken from specific places. Foods will be taken from farm, components from the workshop, and water from the reservoir.
 
 2. For now, resources are transferred freely within the division. In the future, each division will propose and resolve its budget separately.
+
+# Requests & Delegations
+
+1. A director issued OfficialTransferResource to me. He does not care where I get the resource from.
+But he cares about time, destination, and amount.
+
+2. My boss issued Examine to me. He cares that I report the information back. So, in principle,
+I can delegate it to someone who would report to me.
+
+3. Division leader told me to hire a particular manager. It is important that I do it myself, into my workplace.
+I cannot delegate this to anyone else. The action must be the same instance.
+
+4. My employee requested Salary to me. It is important that I do it myself, into my workplace.
+I cannot delegate this to anyone else. The action must be the same instance.
+
+5. A director requested Repair to me. I can delegate it to whoever available to execute the action.
+
+6. I was requested to arrest someone. It is important that I do it myself. The action must be the same instance.
+
+
+An action has resultingInfo(). If any resultingInfo of an action has positive compatibility with resultingInfo of the original action,
+then this information serves as proof of work of the original action.
+
+But this is a bad idea. compatibility must have to be implemented with isProofOfWork, not the other way around.
+
+1. The delegated action information IsProofOfWork of the original action. Therefore, it has positive compatibility with the original action information.
+2. The delegated action information is still IsProofOfWork of the original action, but this is not what the player wants.
+The resulting information is also IsProofOfWork of the original action. Therefore, it has positive compatibility with the original action information.
+An Alibi information must have negative compability with the original action information.
+3. Any delegated action information is not IsProofOfWork of the original action.
