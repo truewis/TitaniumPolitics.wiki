@@ -81,6 +81,7 @@ then this information serves as proof of work of the original action.
 
 But this is a bad idea. compatibility must have to be implemented with isProofOfWork, not the other way around.
 
+### New Implementation:
 1. The delegated action information IsProofOfWork of the original action. Therefore, it has positive compatibility with the original action information.
 2. The delegated action information is still IsProofOfWork of the original action, but this is not what the player wants.
 The resulting information is also IsProofOfWork of the original action. Therefore, it has positive compatibility with the original action information.
