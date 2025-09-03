@@ -3,7 +3,7 @@
 1. The Mechanic is elected by the general public. Anyone who certifies as a technician is eligible. The term is 60 days.
 2. Resolve the budget every 15 days. If two of them do not approve, the cabinet has to make a new budget proposal.
 3. It can request hearings on various subjects, e.g. new cabinet members. They do not have authority over hiring of cabinet members, but the hearing is public and will affect the public opinion on the cabinet.
-4. It can fire cabinet members if two of them agree. This should rarely happen, because the machanic hired them at the first place.
+4. It can fire cabinet members if two of them agree. This way mechanic can have some control over the cabinet.
 5. The observer rarely exercises her power as a member of the triumvirate.
 
 # The cabinet
