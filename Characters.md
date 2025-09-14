@@ -127,3 +127,13 @@ He has many friends and a loud, cheeky way of speaking, probably from spending a
 
 ### Gameplay
 During the day, he watches over the small mending shop tucked in a corner of the market in place of his mother, who goes off to work at the mines. But minding the shop bores him to no end, so he often abandons it to run off and play with his friends. From time to time, he thinks about his father, who hasn’t come home in years—so long that he can barely remember what the man even looks like. His mother seems unbothered by that worthless man, though perhaps that’s because he still sends home a sizable sum of money every month.
+
+## Salvor
+### Appearance
+A brown man in his late twenties, with a frame that seems to have thinned from years of long nights and working meals skipped. His silver-streaked hair is always neatly combed back, and his spectacles glint like the edge of a blade whenever he turns his head. His shirts are impeccably tailored, though the elbows are faintly shiny from constant use—pragmatic, not vain. His face rarely betrays emotion, save for the faint tightening around his eyes when numbers fail to align as they should.
+
+### Personality
+Salvor speaks with measured precision, each word chosen as if it were part of a delicate transaction. He remembers every promise ever made to him and every favor he has ever granted. Though outwardly calm, he has a reputation for dismantling opponents with nothing more than patient questioning and an arched brow. He believes sentiment clouds judgment, and he carries that belief like a quiet shield. While he claims to serve the public good, one can’t help but wonder if the stability he builds is simply the foundation for his own unshakable dominion.
+
+### Gameplay
+Salvor is another director of the infrastructure division without an engineering degree. At night, he retreats to his study, where towering stacks of ledgers and reports become his battlefield. Very few people wants to work with him, but Alina has found his managing capabilities to be quite handy. His influence quietly stretches across the division.
