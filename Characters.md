@@ -107,7 +107,6 @@ The Interior Division Leader is, ironically, a rather cheerful and personable fi
 He carries a heavy duty headset around his neck, safety glasses in one of the pockets of his toolbelt. He wears fancy brand-new jean apron every day to work, which signifies the irony of this character. Also wears a factory helmet, which is thinner than mining helmets and without headlight.
 ![image](https://github.com/truewis/TitaniumPolitics/assets/22466647/aceb9061-2b2e-4a72-8d79-04889f71a266)
 
-
 ### Personality
 This Division Leader is a soft pragmatist. They love comfort and luxury, while also having the intelligence of an Engineer from the Infrastructure Division, so they focus on maximizing the latent potential of the Industry Division, which is what they have done for the past 15 years in this post. They are close friends with the leader of the Mining Division, because of the overlap between their jobs, and also have a bad history with the current leader of the Infrastructure Division, but nobody is sure why. Neither one of them will say, either, but they’re clearly the most antagonistic towards each other during meetings between division leaders.
 
@@ -118,3 +117,13 @@ Just your favorite professor.
 
 ### Personality
 The Education Division Leader is best described as the headmaster of a school. Formerly an Industry Division Leader, this person is only somewhat focused on the education of the students there, and does everything in their power to foster competition between students in order to produce the most intelligent people possible for the higher-tier divisions. The higher one scores in tests and/or grades, the better the classes they have access to, so it’s very momentum-heavy in terms of possibilities for education there. 
+
+## Yuri
+### Appearance
+A small boy of about ten. He has short-cropped black hair and dark eyes. He wears a cheap canvas jacket and shorts, though they’re so torn up that you can see the places his mother has patched them over and over. She must be quite handy, because despite all that, they don’t look like rags. His body is covered in half-healed scrapes from falling here and there, and though his mother dislikes seeing him running around in such a state, she at least makes homemade cloth bandages to keep sticking on him.
+
+### Personality
+He has many friends and a loud, cheeky way of speaking, probably from spending all day playing ball around the marketplace. Even when soldiers or engineers come by on inspection, he keeps on playing with his friends as if nothing is happening, often startling the nearby merchants half to death.
+
+### Gameplay
+During the day, he watches over the small mending shop tucked in a corner of the market in place of his mother, who goes off to work at the mines. But minding the shop bores him to no end, so he often abandons it to run off and play with his friends. From time to time, he thinks about his father, who hasn’t come home in years—so long that he can barely remember what the man even looks like. His mother seems unbothered by that worthless man, though perhaps that’s because he still sends home a sizable sum of money every month.
