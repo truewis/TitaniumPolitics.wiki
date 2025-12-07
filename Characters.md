@@ -43,6 +43,8 @@ Although she seems quiet and non-confrontational, she is actually quite arrogant
 Just recently hired into the facilities department, Rui is immediately assigned to a director thanks to her background. (In a station with a population of only ten thousand, a director is a very high-ranking position, just below the department head.) However, her abrasive personality causes all sorts of issues, and amidst the chaos, her superior, Alina, suddenly steps down.
 
 ## Krailin
+<img width="1024" height="2048" alt="Krailin" src="https://github.com/user-attachments/assets/adcfbca1-e6c0-4b38-9b7a-9669f243811a" />
+
 ### Appearance
 A short, muscular middle-aged man. He wears a grease-stained mechanic's jumpsuit and casually carries tools that look like they could kill someone. On top of that, he seems to be drunk for about half of his working hours...
 
@@ -55,6 +57,8 @@ Krailinis resented by the other managers in the Facilities Department, but he’
 _“Well, if I’m bein’ honest, our biggest problem is the other divisions gettin’ all uppity on us and thinkin’ they’re all important and such. You think they could survive without us? The best of the best of those Industry people, you think they’d be able to keep up with us? Hm? No. No, I don’t think so. But they feel strong when they’re all together, tellin’ each other how important they are and convincin’ themselves into believin’ they don’t need us as much as we need them. Funny thing is - everyone needs us. Including ourselves.”_
 
 ## Veame
+<img width="1000" height="2000" alt="Vaeme" src="https://github.com/user-attachments/assets/bf768177-2341-4393-963b-e19714ef6469" />
+
 ### Appearance
 A tall man in his early 40s. He has sculpted, almost statuesque features and places great importance on maintaining a polished appearance. He wears a sharply tailored, glossy suit with squared shoulders, never bothering with any kind of safety gear. He’s particularly memorable for the distinctive smile he wears when looking down on others.
 
@@ -119,6 +123,8 @@ Just your favorite professor.
 The Education Division Leader is best described as the headmaster of a school. Formerly an Industry Division Leader, this person is only somewhat focused on the education of the students there, and does everything in their power to foster competition between students in order to produce the most intelligent people possible for the higher-tier divisions. The higher one scores in tests and/or grades, the better the classes they have access to, so it’s very momentum-heavy in terms of possibilities for education there. 
 
 ## Yuri
+<img width="1024" height="2048" alt="20250927_Truewis_Yuri_2K_00" src="https://github.com/user-attachments/assets/aeaaeed5-7757-484d-9296-13b049805109" />
+
 ### Appearance
 A small boy of about ten. He has short-cropped black hair and dark eyes. He wears a cheap canvas jacket and shorts, though they’re so torn up that you can see the places his mother has patched them over and over. She must be quite handy, because despite all that, they don’t look like rags. His body is covered in half-healed scrapes from falling here and there, and though his mother dislikes seeing him running around in such a state, she at least makes homemade cloth bandages to keep sticking on him.
 
@@ -129,6 +135,8 @@ He has many friends and a loud, cheeky way of speaking, probably from spending a
 During the day, he watches over the small mending shop tucked in a corner of the market in place of his mother, who goes off to work at the mines. But minding the shop bores him to no end, so he often abandons it to run off and play with his friends. From time to time, he thinks about his father, who hasn’t come home in years—so long that he can barely remember what the man even looks like. His mother seems unbothered by that worthless man, though perhaps that’s because he still sends home a sizable sum of money every month.
 
 ## Salvor
+<img width="1024" height="2048" alt="Salvor_fin_1024x2048_00" src="https://github.com/user-attachments/assets/ebad7214-cfa9-4b06-9b4d-c9374fe90cf8" />
+
 ### Appearance
 A brown man in his late twenties, with a frame that seems to have thinned from years of long nights and working meals skipped. His silver-streaked hair is always neatly combed back, and his spectacles glint like the edge of a blade whenever he turns his head. His shirts are impeccably tailored, though the elbows are faintly shiny from constant use—pragmatic, not vain. His face rarely betrays emotion, save for the faint tightening around his eyes when numbers fail to align as they should.
 
