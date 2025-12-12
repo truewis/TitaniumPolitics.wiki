@@ -71,14 +71,15 @@ Veame considers himself the ideal candidate for the next Head of Facilities—bu
 _“Fundamentally, this is a role about collaboration and intercommunication. Truth be told, my main role in projects I have participated in or started over the past several years has revolved around ensuring effective communication between individuals and parties to maximize their efficiency and to make sure the overall vision was being well served. The transferability of those skills is paramount, and germane, in my eyes.”_
 
 ## Astinomis (Safety Division Leader)
+
 ### Appearance
-a middle-aged politician. I haven't specified the gender yet, but it's planned to be determined, as it is not the protagonist and there is no need to leave every character in this game as non-gendered.
+Middle-aged man with almost no facial expression.
 ### Personality
 They have served as a safety officer for a long time and earned their position through charisma and hard work. As a result, they stick to order and hierarchy, and thus open discussion and egalitarianism are not their favorite. Out of all of the leaders, this one is perhaps the most ruthless. This Leader is a shadowy, vague figure, rarely seen in public besides official functions and meetings for the board position. They run an extremely tight ship; the members of the Safety Division are all competent, trained, and equally disciplined people because of their leader. 
-The Division Leader reached this position about 20 years ago. They were a rising star in school, getting top marks, and could have chosen quite literally any division to join had they wanted to. It is out of their own desires that they ended up here.
+The Division Leader reached this position about 10 years ago. They were a rising star in school, getting top marks, and could have chosen quite literally any division to join had they wanted to. Curiously enough, it seems at the beginning of his career, Astinomis did not have such an ambition. He just wanted a quiet engineer position, living peacefully with his family. However, a tragic incident changed his life forever. It is now out of their own desires that they ended up here.
 
 ### Gameplay 
-Starts the game as the minister of safety. 
+Starts the game as the safety division leader. 
 
 ## Nestor (Bioengineering Division Leader)
 ### Appearance
@@ -92,10 +93,15 @@ Once an idealist and still a phenomenal biochemist, in the decade since he’s t
 
 ## Maisarah (Mining Division Leader)
 ### Appearance
-Unsettling combination of a mining helmet (With a headlight and overall blue color for management role. We can talk about it if you want.) and a business suit. Carries a tremendously expensive gold watch and a notebook made out of real organic paper(!) to keep track of his contracts.
+A surprisingly young women for her position. Unsettling combination of a mining equipment and a business suit with skirt, really only for public relations and not practical in any way. Carries a tremendously expensive gold watch and a notebook made out of real organic paper(!) to keep track of her contracts. At one glance, anyone can tell she is extremely superficial. However, they will also tell you that she is one of the most beautiful and stylish in the entire station.
 
 ### Personality
-The Division Leader is very different from the other regular members. In fact, this is the division in which there is the largest disparity between the Leader and the rest of the division. This leader is greedy, uncaring, and just exists to organize the miners into teams for specific tasks. It’s not a particularly difficult job. This Division Leader is the one who came into power right after the union was ended, and is, in fact, the one who came up with the idea to have overseers from the Safety Division. 
+The Division Leader is very different from the other regular members. In fact, this is the division in which there is the largest disparity between the Leader and the rest of the division. Insecurity grew from her inexperience in this inherited job, but there is absolutely no one she can confess this. Hence this leader appears to be greedy, uncaring, and just exists to organize the miners into teams for specific tasks. It’s not a particularly difficult job.
+
+### Gameplay
+Starts the game as the mining division leader. This Division Leader is the one who came into power right after the union was ended, and is, in fact, the one who came up with the idea to have overseers from the Safety Division.
+
+_“Fundamentally, this is a role about collaboration and intercommunication. Truth be told, my main role in projects I have participated in or started over the past several years has revolved around ensuring effective communication between individuals and parties to maximize their efficiency and to make sure the overall vision was being well served. The transferability of those skills is paramount, and germane, in my eyes.”_
 
 ## Charles (Interior Division Leader)
 ### Apperance
