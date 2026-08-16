@@ -151,3 +151,66 @@ Salvor speaks with measured precision, each word chosen as if it were part of a 
 
 ### Gameplay
 Salvor is another director of the infrastructure division without an engineering degree. At night, he retreats to his study, where towering stacks of ledgers and reports become his battlefield. Very few people wants to work with him, but Alina has found his managing capabilities to be quite handy. His influence quietly stretches across the division.
+
+
+## Astinomis (Minister of Security Planning)
+### Appearance
+A man in his fifties with almost no facial expression. He is a quintessential military man whose every movement is sharp and rigid. However, anyone brave enough to stare into his eyes for long enough might discover a deep sadness dwelling within. His police dress uniform seems to fit well on his large frame, which is rock-solid and muscular from continuous physical training.
+
+### Personality
+He worked as a police officer for a long time and earned his position through charisma and sheer effort. As a result, he strictly adheres to order and the chain of command, so he naturally dislikes public debates or informal conversations. Out of all the department heads, this individual is likely the most ruthless. Except for official events and meetings required for his board position, this minister is a shadowy, ambiguous figure who rarely makes public appearances. He runs his ministry with extreme strictness. Thanks to his leadership, every member of the Ministry of Security Planning is competent, well-trained, and disciplined.
+
+This minister reached this position about ten years ago. In his youth, he was a rising star with top marks, capable of joining literally any department he wished. Interestingly, early in his career, Astinomis did not seem to possess such ambition; he simply wanted to hold a quiet job and live peacefully with his family. However, the tragic course of history permanently twisted his life. Coming to hold a position he never even desired was purely driven by his own willpower—a resolve to protect the last remaining precious person in his life: his only daughter...
+
+### Gameplay
+Start the game as the Minister of Security Planning.
+
+## Maisarah (Minister of Mining)
+### Appearance
+A woman in her thirties who looks surprisingly young for her position. Her outfit—combining a hard hat, mining gear, and a business suit with a skirt—is purely for PR purposes, looking entirely impractical and unstable. She carries around an extraordinarily expensive gold watch and a notebook made of actual organic paper (!) to record her contracts. At a glance, it's clear she is extremely superficial. Beyond that, however, people say she is one of the most beautiful individuals on the entire station.
+
+### Personality
+This minister is vastly different from the rest of her department members. In fact, this ministry harbors the largest gap between the minister and the staff. Maisarah herself knows best that she lacks the career background and ability to justify holding a position where she was essentially parachuted in as a mere figurehead. Yet, there is no one around her with whom she can open up and speak candidly. Consequently, in the eyes of her department members, Maisarah appears greedy, indifferent, and focused solely on disrupting and dividing the miners' organization—which isn't a particularly difficult task to pull off anyway.
+
+### Gameplay
+Start the game as the Minister of Mining. This minister came into power right after the labor union was disbanded, and she was the very person who proposed drafting supervisors from the Ministry of Security Planning to oversee the miners. Because of this, outbreaks of violence are never-ending...
+
+## Hans (Workplace Supervisor of the East External Bulkhead)
+### Appearance
+He wears a worn-out police vest—issued during his time at the Ministry of Security Planning—as if it were everyday clothing. Despite his bulky build, he always keeps his eyes wide open, giving him a sharp, intense expression. Being constantly pumped full of stimulants also contributes to his terrifying look. Hanging from his waist is a riot baton from his police days, though it seems to be mostly for show (workplace supervisors are not permitted to use force).
+
+### Personality
+An elderly man. He is a classic middle manager, constantly "squeezed from above and pushed back from below." He is a former police officer who was dismissed due to his frequent use of violence; perhaps to erase that past, he drives his colleagues harder than anyone else. On the other hand, he treats Louis—his nominal superior—with utmost deference.
+
+### Gameplay
+Start the game as the workplace supervisor of the East External Bulkhead, acting as Louis's direct subordinate. Due to dangerous site conditions, the workers refuse to work, placing Louis in a moment where he must decide through Hans whether to enforce forced labor accompanied by violence.
+
+## Lin (Logistics Specialist of the East External Bulkhead)
+### Appearance
+A middle-aged woman. She wears a grease-stained work shirt tied around her waist and continuously keeps a station communication headset draped over her neck. She constantly chews gum as if utterly unbothered by surrounding noise. One of her eyes was replaced with a prosthetic due to a past accident at a logistics warehouse; it occasionally fails to focus, giving off an eerie vibe.
+
+### Personality
+To Lin, ministerial speeches or the human rights of miners carry zero meaning. Her sole concern is where supplies come in from and where they "leak out" to. On the surface, she seems to be quietly organizing documents, but in reality, she is a master of ledger manipulation. Taking advantage of upper management's indifference and lower-level chaos, she siphons off essential materials and routes them to the black market to build her personal retirement fund.
+
+### Gameplay
+Proceed through the game while managing the inventory of the logistics warehouse. Being an exceptionally incompetent person, she draws Louis's ire due to her slow handling of accidents. With a keen eye, Louis discovers Lin's corruption; when specific supplies run low, you must choose whether to request them through official channels or settle matters through the "back door" by dealing with the black market. Depending on Lin's choices, the station's machinery might come to a halt—or prohibited equipment that allows workers to arm themselves might end up leaking in.
+
+## Sasha (Administrator of the East External Bulkhead)
+### Appearance
+A woman in her twenties. She always wears a shirt damp with moisture due to the station's humid air. Slouching, she spends her time buried behind mountains of paper documents. Her glasses have such a high prescription that her eyes appear abnormally large, and she constantly wears a servile smile as if perpetually apologizing to someone. Sitting on her desk is a single, withered artificial potted plant—her sole source of comfort.
+
+### Personality
+She has an extremely conflict-averse personality. While recording fatal worker accidents as "temporary defects arising during human resource reallocation," she feels pangs of conscience; nevertheless, she keeps her mouth shut out of fear that her employment contract might be terminated on the spot. Although she appears incompetent, she understands the station's complex bureaucratic system better than anyone, making her capable of legally "erasing" a person with just a single sheet of paper.
+
+### Gameplay
+Handle public grievances and petitions. She gets caught red-handed by Louis while tossing worker families' petitions directly into the trash without even shredding them. Sasha's "paperwork" shapes public opinion across the station and provides administrative justifications that could potentially ignite a riot.
+
+## Peiyu
+### Appearance
+A man in his late twenties. He wears a police officer uniform that, while frayed in places due to budget cuts, is neatly ironed in its own right. Deep dark circles have settled under his eyes from chronic shift work. Unlike Hans's riot baton, the one hanging at Feiwu's side shows frequent signs of actual use.
+
+### Personality
+A low-ranking public official caught between a sense of justice and hierarchical order. While he once genuinely believed in Astinomis's law and order, there are days when his top priority is simply surviving through the day to receive his rations. Although he turns a blind eye to the sadistic violence of his senior officer, Hans, he deeply despises him on the inside. Despite possessing his own principles like this, he harbors a weak side that sways at crucial moments due to petty gains or a lingering trace of sympathy.
+
+### Gameplay
+Dispatched to maintain order at a collapse site, he starts the game by detaining Louis. At this point, he releases Louis under Astinomis's orders. If Louis commits illegal acts after this, he might run into Feiwu on-site whenever luck runs bad; each time, flexible options such as threats, persuasion, or bribery are available to handle the situation.
