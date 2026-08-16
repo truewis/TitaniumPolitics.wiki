@@ -152,19 +152,6 @@ Salvor speaks with measured precision, each word chosen as if it were part of a 
 ### Gameplay
 Salvor is another director of the infrastructure division without an engineering degree. At night, he retreats to his study, where towering stacks of ledgers and reports become his battlefield. Very few people wants to work with him, but Alina has found his managing capabilities to be quite handy. His influence quietly stretches across the division.
 
-
-## Astinomis (Minister of Security Planning)
-### Appearance
-A man in his fifties with almost no facial expression. He is a quintessential military man whose every movement is sharp and rigid. However, anyone brave enough to stare into his eyes for long enough might discover a deep sadness dwelling within. His police dress uniform seems to fit well on his large frame, which is rock-solid and muscular from continuous physical training.
-
-### Personality
-He worked as a police officer for a long time and earned his position through charisma and sheer effort. As a result, he strictly adheres to order and the chain of command, so he naturally dislikes public debates or informal conversations. Out of all the department heads, this individual is likely the most ruthless. Except for official events and meetings required for his board position, this minister is a shadowy, ambiguous figure who rarely makes public appearances. He runs his ministry with extreme strictness. Thanks to his leadership, every member of the Ministry of Security Planning is competent, well-trained, and disciplined.
-
-This minister reached this position about ten years ago. In his youth, he was a rising star with top marks, capable of joining literally any department he wished. Interestingly, early in his career, Astinomis did not seem to possess such ambition; he simply wanted to hold a quiet job and live peacefully with his family. However, the tragic course of history permanently twisted his life. Coming to hold a position he never even desired was purely driven by his own willpower—a resolve to protect the last remaining precious person in his life: his only daughter...
-
-### Gameplay
-Start the game as the Minister of Security Planning.
-
 ## Maisarah (Minister of Mining)
 ### Appearance
 A woman in her thirties who looks surprisingly young for her position. Her outfit—combining a hard hat, mining gear, and a business suit with a skirt—is purely for PR purposes, looking entirely impractical and unstable. She carries around an extraordinarily expensive gold watch and a notebook made of actual organic paper (!) to record her contracts. At a glance, it's clear she is extremely superficial. Beyond that, however, people say she is one of the most beautiful individuals on the entire station.
